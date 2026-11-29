@@ -1,40 +1,40 @@
 {
-  "date_utc": "2026-11-28T13:28:26Z",
+  "date_utc": "2026-11-29T06:27:14Z",
   "checked": 6230,
-  "working": 3399,
+  "working": 3441,
   "groups": {
-    "Украинские каналы": 126,
-    "Русскоязычные каналы": 300,
-    "Детские": 104,
-    "Сериалы": 90,
+    "Украинские каналы": 128,
+    "Русскоязычные каналы": 314,
+    "Детские": 106,
+    "Сериалы": 89,
+    "Новости": 93,
     "Развлечения": 41,
-    "Музыка": 61,
-    "Другие": 941,
-    "Спорт": 61,
-    "Новости": 95,
-    "Документальные": 97,
-    "Фильмы": 1041,
+    "Музыка": 62,
+    "Другие": 911,
+    "Спорт": 60,
+    "Фильмы": 1071,
+    "Документальные": 96,
     "Ирландские каналы": 2,
-    "Иностранные каналы": 440
+    "Иностранные каналы": 468
   },
   "ireland_verified": 2,
   "unified_playlist": "iptv/wazo_tv.m3u",
   "by_source": {
-    "UA IPTV-org": 78,
-    "Ukrainian-language IPTV-org": 3,
-    "RU-language IPTV-org": 312,
+    "UA IPTV-org": 77,
+    "Ukrainian-language IPTV-org": 4,
+    "RU-language IPTV-org": 330,
     "IE IPTV-org": 36,
-    "UK IPTV-org": 123,
+    "UK IPTV-org": 118,
     "UA Free-TV": 22,
-    "RU Free-TV": 9,
-    "Provider": 652,
-    "Kino Plus": 257,
-    "UA IPTV-org-UA": 257,
+    "RU Free-TV": 10,
+    "Provider": 658,
+    "Kino Plus": 255,
+    "UA IPTV-org-UA": 250,
     "Kids": 5,
-    "Free-TV worldwide": 992,
+    "Free-TV worldwide": 1021,
     "IE Oireachtas official": 1,
-    "IPTV-org world verified": 327,
-    "Verified candidate cache": 325
+    "IPTV-org world verified": 328,
+    "Verified candidate cache": 326
   },
   "sources": {
     "UA IPTV-org": {
@@ -99,7 +99,7 @@
     },
     "Kherson webcam": {
       "fetched": false,
-      "error": "HTTP Error 401: Unauthorized"
+      "error": "<urlopen error [Errno 61] Connection refused>"
     },
     "Free-TV worldwide": {
       "fetched": true,
@@ -113,20 +113,20 @@
     },
     "Verified candidate cache": {
       "fetched": true,
-      "extinf": 3932,
+      "extinf": 4530,
       "unique_added": 877
     }
   },
-  "seconds": 1702,
-  "candidate_cache_size": 4530,
+  "seconds": 724,
+  "candidate_cache_size": 4599,
   "errors": [
     [
       "",
-      2570
+      2718
     ],
     [
-      "Command '['/usr/bin/ffmpeg', '-hide_banner', '-nostdin', '-loglevel', 'error', '-rw_timeout', '50000",
-      261
+      "Command '['/opt/homebrew/bin/ffmpeg', '-hide_banner', '-nostdin', '-loglevel', 'error', '-rw_timeout",
+      71
     ]
   ]
 }
