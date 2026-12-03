@@ -165,7 +165,7 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h305/stream.m3u8
 https://streaming.televizor-24-tochka.ru/live/29.m3u8
 #EXTINF:-1 tvg-id="wz_18a46e4c0533669c2c" tvg-original="Mega.ua" tvg-name="Mega" tvg-logo="https://i.imgur.com/F1v69tn.png" tvg-chno="18" tvg-country="UA" group-title="Украинские каналы",Mega
 https://cdn15.live-tv.cloud/ua_infinitas_tv/mega-abr/playlist.m3u8
-#EXTINF:-1 tvg-id="MegogoMusic.ua@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/04/MEGOGO_Music_%28%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%29.png" http-user-agent="curl/8.16.0" group-title="Украинские каналы",Megogo Music
+#EXTINF:-1 tvg-id="wz_819d2f3eee12bea7d1" tvg-original="MegogoMusic.ua@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/04/MEGOGO_Music_%28%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%29.png" http-user-agent="curl/8.16.0" group-title="Украинские каналы",Megogo Music
 #EXTVLCOPT:http-user-agent=curl/8.16.0
 https://ext.cdn.nashnet.tv/228.0.2.214/index.m3u8
 #EXTINF:-1 tvg-id="Muzvar.ua@SD" tvg-logo="https://i.imgur.com/Klu5k9U.png" group-title="Украинские каналы",Muzvar (1080p)
@@ -289,7 +289,7 @@ http://cdn10.live-tv.od.ua:8081/sferarv/720p/playlist.m3u8
 http://rtsp.cdn.ua/tva.ua_live/_definst_/livestream/playlist.m3u8
 #EXTINF:-1 group-title="Украинские каналы",ТВА tva*org-ua
 http://hls.cdn.ua/tva.ua_live/_definst_/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="wz_1f296e048c0aef81e3" tvg-name="Уніан Серіал HD" group-title="Украинские каналы",Уніан Серіал HD
+#EXTINF:-1 tvg-id="wz_33092343401a0fd9b4" tvg-name="Уніан Серіал HD" group-title="Украинские каналы",Уніан Серіал HD
 http://s2.00x00.es/10622/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 group-title="Украинские каналы",Чернівецький Промінь HD
 http://langate.tv/promin/live_720/index.m3u8
@@ -922,7 +922,7 @@ http://belnovosti.cdn.easyhoster.ru:8080/stream.m3u8
 https://stream.smotrim.ru/hls/vesti_fm/playlist.m3u8?entity=channel&id=199&sign=7a04ce47ac48dd9b7ee0a99025656417
 #EXTINF:-1 tvg-name="Звезда" tvg-logo="https://i.imgur.com/c0L0ncA.png" tvg-id="TelekanalZvezda.ru" tvg-chno="18" tvg-country="RU" group-title="Русскоязычные каналы",Звезда
 https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist.m3u8
-#EXTINF:-1 tvg-id="wz_8884d61b0937554d6d" tvg-original="Moskva24.ru" tvg-name="Москва 24" tvg-logo="https://i.imgur.com/gXbUMVy.png" tvg-country="RU" group-title="Русскоязычные каналы",Москва 24
+#EXTINF:-1 tvg-id="wz_f942b1d6538bfae7d4" tvg-original="Moskva24.ru" tvg-name="Москва 24" tvg-logo="https://i.imgur.com/gXbUMVy.png" tvg-country="RU" group-title="Русскоязычные каналы",Москва 24
 https://stream.smotrim.ru/hls/moscow_24/playlist.m3u8?entity=channel&id=76&sign=e8e1bc15ce94ee7718ef8948500e5d21
 #EXTINF:-1 tvg-id="wz_9fe4a95c09b90e759f" tvg-original="NizhniyNovgorod24.ru" tvg-name="Нижний Новгород 24" tvg-logo="https://i.imgur.com/ZWgPVIC.png" tvg-country="RU" group-title="Русскоязычные каналы",Нижний Новгород 24
 https://live-vestinn.cdnvideo.ru/vestinn/nn24-khl/playlist.m3u8
@@ -3368,7 +3368,7 @@ https://stream8.cinerama.uz/1500/playlist.m3u8
 http://88.212.15.50/live/test_nicktoons/playlist.m3u8
 #EXTINF:-1 tvg-id="wz_ec617e84f809bdbe7b" tvg-original="Nicktoons.pl" tvg-name="Nicktoons (Poland) (576i)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d8/Nicktoons_UK_Logo_2014.png" tvg-chno="79" tvg-country="PL" group-title="Детские",Nicktoons (Poland) (576i) Ⓢ
 http://92.114.85.87:8013/play/a008/index.m3u8
-#EXTINF:-1 tvg-id="wz_bca8171d4423c7388c" tvg-name="NIKI Kids" group-title="Детские",NIKI Kids
+#EXTINF:-1 tvg-id="wz_da102ea99285137c5e" tvg-name="NIKI Kids" group-title="Детские",NIKI Kids
 http://s2.00x00.es/10666/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-id="PBSKidsHawaii.us@SD" tvg-logo="https://i.imgur.com/ambc9le.png" group-title="Детские",PBS Kids Hawaii (720p)
 https://livestream.pbskids.org/out/v1/aa31792fee094b24b09045483f04d150/hast.m3u8
@@ -5539,7 +5539,7 @@ https://cdnapi.kaltura.com/p/2158211/sp/327418300/playManifest/entryId/1_24gfa7q
 https://folxsloapp.b-cdn.net/1080p/index.m3u8
 #EXTINF:-1 group-title="Другие",Foreign Languages UZ
 https://stream8.cinerama.uz/1010/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="wz_f50fb8dc15bf1dee95" group-title="Другие",france24
+#EXTINF:-1 tvg-id="wz_21e4357cd96fc6adb1" group-title="Другие",france24
 http://85.117.37.43/france24/index.m3u8
 #EXTINF:-1 tvg-id="wz_e37e6254dc440eab38" tvg-name="FreeДом" group-title="Другие",FreeДом
 http://s2.00x00.es/10645/index.m3u8?token=0C0BB8C458E3
@@ -6670,7 +6670,7 @@ https://stream8.cinerama.uz/1247/tracks-v1a1/mono.m3u8
 https://flussonic.mkpnet.ru/tv-6febc5aecf84848d/video.m3u8
 #EXTINF:-1 tvg-id="wz_ff40da1b8496bc98d1" group-title="Другие",Моя планета
 https://fs.uplink.kz/moya_planeta/mono.m3u8?token=onlinetv2
-#EXTINF:-1 tvg-name="МТМ (Запоріжжя)" group-title="Другие",МТМ (Запоріжжя)
+#EXTINF:-1 tvg-id="wz_e4d9c7b5bf308e793c" tvg-name="МТМ (Запоріжжя)" group-title="Другие",МТМ (Запоріжжя)
 http://s2.00x00.es/10646/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-id="wz_ab47fc94defd75ae4a" tvg-name="Музвар" group-title="Другие",Музвар
 http://s2.00x00.es/20940/index.m3u8?token=0C0BB8C458E3
