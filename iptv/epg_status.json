@@ -1,11 +1,11 @@
 {
   "streams": 3441,
-  "assigned": 915,
-  "with_programme": 692,
+  "assigned": 911,
+  "with_programme": 689,
   "methods": {
     "exact": 58,
-    "id": 214,
-    "name": 551,
+    "id": 209,
+    "name": 552,
     "ua_alias": 21,
     "movie_exact": 71
   },
@@ -14,12 +14,12 @@
       "mapped": 2
     },
     "Украинские каналы": {
-      "mapped": 71,
-      "unmatched": 57
+      "mapped": 72,
+      "unmatched": 56
     },
     "Русскоязычные каналы": {
-      "mapped": 132,
-      "unmatched": 182
+      "mapped": 136,
+      "unmatched": 178
     },
     "Фильмы": {
       "unmatched": 1000,
@@ -33,16 +33,16 @@
       "mapped": 41
     },
     "Документальные": {
-      "unmatched": 58,
-      "mapped": 38
+      "unmatched": 60,
+      "mapped": 36
     },
     "Новости": {
-      "mapped": 24,
-      "unmatched": 69
+      "mapped": 23,
+      "unmatched": 70
     },
     "Спорт": {
-      "mapped": 24,
-      "unmatched": 36
+      "mapped": 22,
+      "unmatched": 38
     },
     "Музыка": {
       "mapped": 17,
@@ -57,35 +57,35 @@
       "mapped": 89
     },
     "Другие": {
-      "unmatched": 523,
-      "mapped": 388
+      "unmatched": 527,
+      "mapped": 384
     }
   },
-  "programmes": 86552,
+  "programmes": 82897,
   "by_source": {
-    "lite": 37897,
-    "ua": 4740,
-    "ie": 253,
-    "uk": 1072,
-    "ru": 1645,
-    "gb": 4599,
-    "world": 1410,
-    "de": 1189,
-    "fr": 955,
-    "pl": 3652,
+    "lite": 37358,
+    "ua": 3998,
+    "ie": 231,
+    "uk": 1060,
+    "ru": 2227,
+    "gb": 4581,
+    "world": 1354,
+    "de": 1183,
+    "fr": 921,
+    "pl": 3658,
     "es": 1158,
-    "it": 3294,
-    "nl": 2825,
-    "programtv": 253,
-    "dearua": 533,
-    "dearru": 486,
-    "dearus": 6312,
-    "sharecz": 1425,
-    "sharetr": 416,
-    "shareau": 217,
-    "sharero": 949,
-    "sharept": 150,
-    "bcu": 11122
+    "it": 3269,
+    "nl": 2817,
+    "programtv": 117,
+    "dearua": 489,
+    "dearru": 277,
+    "dearus": 5138,
+    "sharecz": 1068,
+    "sharetr": 403,
+    "shareau": 215,
+    "sharero": 916,
+    "sharept": 157,
+    "bcu": 10302
   },
-  "epg_gzip_bytes": 7181347
+  "epg_gzip_bytes": 7206036
 }
