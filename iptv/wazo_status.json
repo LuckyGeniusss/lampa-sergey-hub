@@ -1,66 +1,66 @@
 {
-  "date_utc": "2026-11-29T06:27:14Z",
-  "checked": 6230,
-  "working": 3441,
+  "date_utc": "2026-12-05T13:48:00Z",
+  "checked": 6770,
+  "working": 3438,
   "groups": {
-    "Украинские каналы": 128,
-    "Русскоязычные каналы": 314,
-    "Детские": 106,
-    "Сериалы": 89,
-    "Новости": 93,
-    "Развлечения": 41,
+    "Украинские каналы": 135,
+    "Русскоязычные каналы": 358,
+    "Детские": 97,
+    "Сериалы": 91,
     "Музыка": 62,
-    "Другие": 911,
+    "Другие": 875,
+    "Развлечения": 38,
     "Спорт": 60,
-    "Фильмы": 1071,
-    "Документальные": 96,
+    "Новости": 98,
+    "Документальные": 84,
+    "Фильмы": 1092,
     "Ирландские каналы": 2,
-    "Иностранные каналы": 468
+    "Иностранные каналы": 446
   },
   "ireland_verified": 2,
   "unified_playlist": "iptv/wazo_tv.m3u",
   "by_source": {
-    "UA IPTV-org": 77,
+    "UA IPTV-org": 72,
     "Ukrainian-language IPTV-org": 4,
-    "RU-language IPTV-org": 330,
+    "RU-language IPTV-org": 291,
     "IE IPTV-org": 36,
-    "UK IPTV-org": 118,
+    "UK IPTV-org": 124,
     "UA Free-TV": 22,
     "RU Free-TV": 10,
-    "Provider": 658,
-    "Kino Plus": 255,
-    "UA IPTV-org-UA": 250,
-    "Kids": 5,
-    "Free-TV worldwide": 1021,
+    "Provider": 602,
+    "Kino Plus": 242,
+    "UA IPTV-org-UA": 235,
+    "Kids": 7,
+    "Free-TV worldwide": 1008,
     "IE Oireachtas official": 1,
-    "IPTV-org world verified": 328,
-    "Verified candidate cache": 326
+    "IPTV-org world verified": 320,
+    "Verified candidate cache": 464
   },
   "sources": {
     "UA IPTV-org": {
       "fetched": true,
-      "extinf": 200,
-      "unique_added": 199
+      "extinf": 195,
+      "unique_added": 194
     },
     "Ukrainian-language IPTV-org": {
       "fetched": true,
-      "extinf": 175,
+      "extinf": 171,
       "unique_added": 9
     },
     "RU-language IPTV-org": {
       "fetched": true,
-      "extinf": 678,
-      "unique_added": 624
+      "extinf": 667,
+      "unique_added": 614
     },
     "IE IPTV-org": {
       "fetched": true,
-      "extinf": 58,
-      "unique_added": 56
+      "extinf": 54,
+      "unique_added": 52
     },
     "UK IPTV-org": {
       "fetched": true,
-      "extinf": 301,
-      "unique_added": 256
+      "extinf": 275,
+      "unique_added": 235
     },
     "UA Free-TV": {
       "fetched": true,
@@ -70,26 +70,26 @@
     "RU Free-TV": {
       "fetched": true,
       "extinf": 59,
-      "unique_added": 47
+      "unique_added": 51
     },
     "Provider": {
       "fetched": true,
-      "extinf": 1519,
-      "unique_added": 1126
+      "extinf": 1272,
+      "unique_added": 937
     },
     "Kino Plus": {
       "fetched": true,
-      "extinf": 949,
-      "unique_added": 284
+      "extinf": 842,
+      "unique_added": 303
     },
     "UA IPTV-org-UA": {
       "fetched": true,
-      "extinf": 381,
-      "unique_added": 307
+      "extinf": 581,
+      "unique_added": 442
     },
     "Kids": {
       "fetched": true,
-      "extinf": 42,
+      "extinf": 31,
       "unique_added": 18
     },
     "PeersTV (moved)": {
@@ -99,7 +99,7 @@
     },
     "Kherson webcam": {
       "fetched": false,
-      "error": "<urlopen error [Errno 61] Connection refused>"
+      "error": "HTTP Error 401: Unauthorized"
     },
     "Free-TV worldwide": {
       "fetched": true,
@@ -109,24 +109,24 @@
     "IPTV-org world verified": {
       "fetched": true,
       "extinf": 386,
-      "unique_added": 368
+      "unique_added": 370
     },
     "Verified candidate cache": {
       "fetched": true,
-      "extinf": 4530,
-      "unique_added": 877
+      "extinf": 4599,
+      "unique_added": 1486
     }
   },
-  "seconds": 724,
-  "candidate_cache_size": 4599,
+  "seconds": 1620,
+  "candidate_cache_size": 5014,
   "errors": [
     [
       "",
-      2718
+      3129
     ],
     [
-      "Command '['/opt/homebrew/bin/ffmpeg', '-hide_banner', '-nostdin', '-loglevel', 'error', '-rw_timeout",
-      71
+      "Command '['/usr/bin/ffmpeg', '-hide_banner', '-nostdin', '-loglevel', 'error', '-rw_timeout', '50000",
+      203
     ]
   ]
 }
