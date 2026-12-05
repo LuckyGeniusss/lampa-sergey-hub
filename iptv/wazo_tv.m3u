@@ -9,11 +9,11 @@ https://dash2.antik.sk/live/test_one_plus_one_int_tizen/playlist.m3u8
 https://dash2.antik.sk/live/1plus1_marathon/playlist.m3u8
 #EXTINF:-1 tvg-id="wz_b9d90194e666681e4c" group-title="Украинские каналы",1+1 UA
 http://m3u8.ott.blue/C5UK_1plus1SD/mpegts?token=94450098895765784220366841698509
-#EXTINF:-1 tvg-id="wz_fa00ff3c9ebe2327d3" tvg-name="1+1 Марафон" group-title="Украинские каналы",1+1 Марафон
+#EXTINF:-1 tvg-id="wz_3752219b8c67abb6ad" tvg-name="1+1 Марафон" group-title="Украинские каналы",1+1 Марафон
 http://s2.00x00.es/10603/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-id="wz_fa00ff3c9ebe2327d3" tvg-original="62846" tvg-rec="0" catchup-days="0" tvg-logo="http://epg.propg.net/img/channel_icons/62846.png" group-title="Украинские каналы",1+1 Марафон HD
+#EXTINF:-1 tvg-id="wz_7782c8c3e27ffa8a49" tvg-original="62846" tvg-rec="0" catchup-days="0" tvg-logo="http://epg.propg.net/img/channel_icons/62846.png" group-title="Украинские каналы",1+1 Марафон HD
 http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/62846/hlsx/pl.m3u8
-#EXTINF:-1 tvg-id="wz_fa00ff3c9ebe2327d3" tvg-name="1+1 Марафон HD" group-title="Украинские каналы",1+1 Марафон HD
+#EXTINF:-1 tvg-id="wz_7782c8c3e27ffa8a49" tvg-name="1+1 Марафон HD" group-title="Украинские каналы",1+1 Марафон HD
 http://s2.00x00.es/10602/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="1+1 Міжнародний" group-title="Украинские каналы",1+1 Міжнародний
 http://s2.00x00.es/10604/index.m3u8?token=0C0BB8C458E3
@@ -71,7 +71,7 @@ https://ext.cdn.nashnet.tv/228.0.1.60/index.m3u8
 https://dash3.antik.sk/live/test_espresso/playlist.m3u8
 #EXTINF:-1 tvg-id="wz_b1dc2e0bc592bec8bd" tvg-original="EspresoTV.ua@SD" tvg-logo="https://i.imgur.com/xNatV8K.png" group-title="Украинские каналы",Espreso TV (1080p)
 https://api-tv.ipnet.ua/api/v1/manifest/2118742594.m3u8
-#EXTINF:-1 tvg-id="wz_ba5ebf968a178fbc47" tvg-original="EWTNUkraine.ua@SD" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/c/c8/EWTN_Logo_and_Wordmark_%282016%29.svg/1920px-EWTN_Logo_and_Wordmark_%282016%29.svg.png" group-title="Украинские каналы",EWTN Ukraine (1080p)
+#EXTINF:-1 tvg-id="wz_b630ec5f6399182d75" tvg-original="EWTNUkraine.ua@SD" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/c/c8/EWTN_Logo_and_Wordmark_%282016%29.svg/1920px-EWTN_Logo_and_Wordmark_%282016%29.svg.png" group-title="Украинские каналы",EWTN Ukraine (1080p)
 https://cdn3.wowza.com/1/WjduMm1tYnlwNXQx/M01NV3Uz/hls/live/playlist.m3u8
 #EXTINF:-1 tvg-id="wz_171bb57b9251a76701" tvg-original="FilmUADrama.ua@SD" tvg-logo="https://i.imgur.com/Hnwsh5d.png" group-title="Украинские каналы",FilmUADrama
 https://dash2.antik.sk/live/test_film_drama_atktv/playlist.m3u8
@@ -146,7 +146,7 @@ http://777905.live.tvstitch.com/playlist.m3u8?master=568&source=aHR0cDovLzE3Ni4x
 #EXTVLCOPT:http-referrer=http://live.tvstitch.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
 http://777905.live.tvstitch.com/playlist.m3u8?master=102&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDgvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA1OTk5NDcmc3Q9N3ROblpCZy02WTBka1RuekRIZjU0QQ==
-#EXTINF:-1 tvg-id="wz_f728832cc1fb8d31da" tvg-original="ViasatSerial.ua@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7d/Viasat_Serial.svg" http-referrer="http://live.tvstitch.com/" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36" group-title="Украинские каналы",like Gecko) Chrome/152.0.0.0 Safari/537.36" group-title="Movies;Series",Viasat Serial
+#EXTINF:-1 tvg-id="wz_579028a24c7b0c4119" tvg-original="ViasatSerial.ua@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7d/Viasat_Serial.svg" http-referrer="http://live.tvstitch.com/" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36" group-title="Украинские каналы",like Gecko) Chrome/152.0.0.0 Safari/537.36" group-title="Movies;Series",Viasat Serial
 #EXTVLCOPT:http-referrer=http://live.tvstitch.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
 http://777905.live.tvstitch.com/playlist.m3u8?master=599&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDUvdHJhY2tzLXYyYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA2MDExNzAmc3Q9VS12czVHQmhOdF9WQXJ4bHVYVzR2dw==
@@ -190,7 +190,7 @@ https://api-tv.ipnet.ua/api/v1/manifest/2118742505.m3u8
 https://live.1tv.od.ua/stream1/channel1/playlist.m3u8
 #EXTINF:-1 tvg-id="PervyygorodskoyOdessa.ua@SD" tvg-logo="https://i.imgur.com/8qdc6aO.png" group-title="Украинские каналы",Pervyy gorodskoy. Odessa (576p)
 http://91.194.79.46:8081/stream2/channel2/playlist.m3u8
-#EXTINF:-1 tvg-id="wz_2a61f729a7a2180e0a" tvg-original="PTV.ua@SD" tvg-logo="https://i.imgur.com/WDHoSVz.png" group-title="Украинские каналы",PTV (Ukraine) (720p)
+#EXTINF:-1 tvg-id="wz_1fa146a59da6c4c4c5" tvg-original="PTV.ua@SD" tvg-logo="https://i.imgur.com/WDHoSVz.png" group-title="Украинские каналы",PTV (Ukraine) (720p)
 https://cdn15.live-tv.cloud/ua_infinitas_tv/hrpl-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="wz_820a2356474ed13025" tvg-original="RadaTV.ua@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Rada_TV_%282021%29.svg/960px-Rada_TV_%282021%29.svg.png" group-title="Украинские каналы",Rada TV (720p)
 https://cdn15.live-tv.cloud/ua_infinitas_tv/rada-abr/playlist.m3u8
@@ -401,7 +401,7 @@ http://31.148.5.241/kanal_14/index.m3u8
 https://stream8.cinerama.uz/1273/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="wz_5901f3db0a8ab76505" tvg-original="Dorama.ru@SD" tvg-logo="https://i.imgur.com/ZH5LuXU.png" group-title="Русскоязычные каналы",Dorama (576p)
 https://fs.uplink.kz/dorama/mono.m3u8?token=onlinetv
-#EXTINF:-1 tvg-id="wz_505b620395310cbeeb" tvg-original="Drive.ru@SD" tvg-logo="https://i.imgur.com/FnuwfSC.png" group-title="Русскоязычные каналы",Drive (576i)
+#EXTINF:-1 tvg-id="wz_3b65b99227bf37e14c" tvg-original="Drive.ru@SD" tvg-logo="https://i.imgur.com/FnuwfSC.png" group-title="Русскоязычные каналы",Drive (576i)
 https://stream8.cinerama.uz/1421/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="wz_70668c219f9ee0b529" tvg-original="DumaTV.ru@SD" tvg-logo="https://i.imgur.com/JvlO3PU.png" group-title="Русскоязычные каналы",Duma TV (720p)
 http://185.23.80.23:8080/DumaTV/index.m3u8
@@ -481,7 +481,7 @@ https://klukva.mediacdn.ru/cdn/klukva/playlist.m3u8
 http://176.118.197.101/Komediya/index.m3u8
 #EXTINF:-1 tvg-id="wz_1e8e6c146ba73781a7" tvg-original="KrikTV.ru@SD" tvg-logo="https://i.imgur.com/rtuChZR.png" group-title="Русскоязычные каналы",Krik-TV (1080p)
 http://cdn-01.bonus-tv.ru/kriktv_edge/playlist.m3u8
-#EXTINF:-1 tvg-id="wz_77aa22808054be0ec3" tvg-original="Ktoestkto.ru@SD" tvg-logo="https://i.imgur.com/PmD17UQ.png" group-title="Русскоязычные каналы",Kto est kto (576p)
+#EXTINF:-1 tvg-id="wz_7e69aa12eb91accb22" tvg-original="Ktoestkto.ru@SD" tvg-logo="https://i.imgur.com/PmD17UQ.png" group-title="Русскоязычные каналы",Kto est kto (576p)
 http://s7.merlive.am/ktoestkto/index.m3u8
 #EXTINF:-1 tvg-id="KTOKUDA.ru@SD" tvg-logo="https://ntvplus.tv/files/image/68/79/06/9wn.png" group-title="Русскоязычные каналы",KTOKUDA (576p)
 http://s7.merlive.am/ktokuda/index.m3u8
@@ -524,9 +524,9 @@ http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
 http://31.148.5.241/kanal_3/index.m3u8
 #EXTINF:-1 tvg-id="wz_25663943c1300cd03c" tvg-original="Mir.ru@SD" tvg-logo="https://i.imgur.com/AqWaJT8.png" group-title="Русскоязычные каналы",Mir (1080p)
 https://stream8.cinerama.uz/1218/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="wz_6a2c133fe1c546cd38" tvg-original="Mir24.ru@SD" tvg-logo="https://i.imgur.com/dj9c8Yd.png" group-title="Русскоязычные каналы",Mir 24 (1080p)
+#EXTINF:-1 tvg-id="wz_f80f06dfc4b0443cc1" tvg-original="Mir24.ru@SD" tvg-logo="https://i.imgur.com/dj9c8Yd.png" group-title="Русскоязычные каналы",Mir 24 (1080p)
 https://stream8.cinerama.uz/1219/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="wz_6a2c133fe1c546cd38" tvg-original="Mir24.ru@SD" tvg-logo="https://i.imgur.com/dj9c8Yd.png" group-title="Русскоязычные каналы",Mir 24 (1080p)
+#EXTINF:-1 tvg-id="wz_f80f06dfc4b0443cc1" tvg-original="Mir24.ru@SD" tvg-logo="https://i.imgur.com/dj9c8Yd.png" group-title="Русскоязычные каналы",Mir 24 (1080p)
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
 #EXTINF:-1 tvg-id="MirBelogorya.ru@SD" tvg-logo="https://mirbelogorya.ru/images/logo/Logo_Mir_Belogorya_purple_gradient.png" group-title="Русскоязычные каналы",Mir Belogorya (720p) [Geo-blocked]
 http://mirbelogorya.ru:8080/mirbelogorya/index.m3u8
@@ -3669,7 +3669,7 @@ http://195.64.140.147:10145/145
 https://fs.uplink.kz/viju_history/mono.m3u8?token=onlinetv2
 #EXTINF:-1 tvg-id="wz_9f6b5b3623e2539b6a" tvg-original="ViasatHistory.hu" tvg-name="Viasat History" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9e/Viasat_History_2026.svg?utm_source=hu.wikipedia.org&utm_campaign=index&utm_content=original" tvg-chno="27" tvg-country="HU" group-title="Документальные",Viasat History
 http://141.94.193.53:80/Viasat_History_HD/index.m3u8
-#EXTINF:-1 tvg-id="ViasatHistory.cz@SD" tvg-logo="https://i.imgur.com/wRP9XA7.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Документальные",Viasat History (Czech Republic)
+#EXTINF:-1 tvg-id="wz_a3a10037079d661e6f" tvg-original="ViasatHistory.cz@SD" tvg-logo="https://i.imgur.com/wRP9XA7.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Документальные",Viasat History (Czech Republic)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.15.50/live/test_viasat_history_atk_tv/playlist.m3u8
 #EXTINF:-1 tvg-id="wz_2d31b3653df36efad8" group-title="Документальные",Viasat Nature
@@ -4471,7 +4471,7 @@ https://nrvideo1.newradio.it:1936/awrgaebshj/awrgaebshj/playlist.m3u8
 https://cdn.cubws.com/live/globus.m3u8
 #EXTINF:-1 tvg-name="Gnomi" tvg-logo="https://i.imgur.com/mHCk05E.png" tvg-id="gnomitv.gr" tvg-chno="55" tvg-country="GR" group-title="Иностранные каналы",Gnomi
 https://live.streams.ovh:8081/gnomitv/index.m3u8
-#EXTINF:-1 tvg-id="wz_7124c534f47d550399" tvg-original="GoldTV.it" tvg-name="Gold Tv" tvg-logo="https://i.imgur.com/3rVi4kD.png" tvg-country="IT" group-title="Иностранные каналы",Gold Tv
+#EXTINF:-1 tvg-id="wz_821b137d6948e6a6a6" tvg-original="GoldTV.it" tvg-name="Gold Tv" tvg-logo="https://i.imgur.com/3rVi4kD.png" tvg-country="IT" group-title="Иностранные каналы",Gold Tv
 https://5f11919dca3bd.streamlock.net/goldtv/goldtv/playlist.m3u8
 #EXTINF:-1 tvg-name="GRP Televisione" tvg-logo="https://i.imgur.com/1zNPpVE.png" tvg-country="IT" group-title="Иностранные каналы",GRP Televisione
 https://webstream.multistream.it/memfs/a3195c96-f884-4c74-924f-2648814fc0b5.m3u8
