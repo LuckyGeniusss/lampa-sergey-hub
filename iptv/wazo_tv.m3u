@@ -3,9 +3,9 @@
 https://oirtv.oireachtas.ie/hls_2.m3u8
 #EXTINF:-1 tvg-id="wz_7aa873b095dd686603" tvg-original="TG4.ie@SD" tvg-logo="https://i.imgur.com/XiAKb4E.png" group-title="Ирландские каналы",TG4 (1080p)
 https://fastly.live.brightcove.com/6384196213112/eu-west-1/1555966122001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoieDl2YzlnLmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiMTU1NTk2NjEyMjAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyIxNTU1OTY2MTIyMDAxIl0sImp0aSI6IjYzODQxOTYyMTMxMTIifQ.Co2xR3kmJBoxTaFTpwU0b37lJ05vNt-y32-SwfM26EA/chunklist.m3u8
-#EXTINF:-1 tvg-id="wz_463bce1da68607778c" tvg-original="1plus1_international" tvg-name="1+1 International" group-title="Украинские каналы",1+1 International
+#EXTINF:-1 tvg-id="wz_43a60ba901470c5233" tvg-original="1plus1_international" tvg-name="1+1 International" group-title="Украинские каналы",1+1 International
 http://138.201.201.47//playlist.php?id=1plus1_international
-#EXTINF:-1 tvg-id="wz_463bce1da68607778c" tvg-original="1plus1_international_hd" tvg-name="1+1 International HD" group-title="Украинские каналы",1+1 International HD
+#EXTINF:-1 tvg-id="wz_43a60ba901470c5233" tvg-original="1plus1_international_hd" tvg-name="1+1 International HD" group-title="Украинские каналы",1+1 International HD
 http://138.201.201.47//playlist.php?id=1plus1_international_hd
 #EXTINF:-1 tvg-id="wz_f86cdf1a72de652481" tvg-original="1Plus1International.ua@HD" tvg-logo="https://i.imgur.com/LOY0rtp.png" group-title="Украинские каналы",1+1 International HD (720p)
 https://dash2.antik.sk/live/test_one_plus_one_int_tizen/playlist.m3u8
@@ -13,15 +13,15 @@ https://dash2.antik.sk/live/test_one_plus_one_int_tizen/playlist.m3u8
 https://dash2.antik.sk/live/1plus1_marathon/playlist.m3u8
 #EXTINF:-1 tvg-id="wz_b9d90194e666681e4c" group-title="Украинские каналы",1+1 UA
 http://m3u8.ott.blue/C5UK_1plus1SD/mpegts?token=94450098895765784220366841698509
-#EXTINF:-1 tvg-id="wz_3752219b8c67abb6ad" tvg-name="1+1 Марафон" group-title="Украинские каналы",1+1 Марафон
+#EXTINF:-1 tvg-id="wz_fa00ff3c9ebe2327d3" tvg-name="1+1 Марафон" group-title="Украинские каналы",1+1 Марафон
 http://s2.00x00.es/10603/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-id="wz_fa00ff3c9ebe2327d3" tvg-original="1plus1" tvg-name="1+1 Марафон" group-title="Украинские каналы",1+1 Марафон
 http://138.201.201.47//playlist.php?id=1plus1
-#EXTINF:-1 tvg-id="wz_7782c8c3e27ffa8a49" tvg-name="1+1 Марафон HD" group-title="Украинские каналы",1+1 Марафон HD
+#EXTINF:-1 tvg-id="wz_fa00ff3c9ebe2327d3" tvg-name="1+1 Марафон HD" group-title="Украинские каналы",1+1 Марафон HD
 http://s2.00x00.es/10602/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-id="wz_fa00ff3c9ebe2327d3" tvg-original="1plus1-hd" tvg-name="1+1 Марафон HD" group-title="Украинские каналы",1+1 Марафон HD
 http://138.201.201.47//playlist.php?id=1plus1-hd
-#EXTINF:-1 tvg-id="wz_7782c8c3e27ffa8a49" tvg-original="62846" tvg-rec="0" catchup-days="0" tvg-logo="http://epg.propg.net/img/channel_icons/62846.png" group-title="Украинские каналы",1+1 Марафон HD
+#EXTINF:-1 tvg-id="wz_fa00ff3c9ebe2327d3" tvg-original="62846" tvg-rec="0" catchup-days="0" tvg-logo="http://epg.propg.net/img/channel_icons/62846.png" group-title="Украинские каналы",1+1 Марафон HD
 http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/62846/hlsx/pl.m3u8
 #EXTINF:-1 tvg-id="1+1 МАРАФОН HD UA"  tvg-logo="https://icon.uspeh.my/icon/1+1%20%D0%9C%D0%B0%D1%80%D0%B0%D1%84%D0%BE%D0%BD%20HD%20UA.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8116/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="7" group-title="Украинские каналы",1+1 МАРАФОН HD UA
 https://live.uspeh.my/8116/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
@@ -55,7 +55,7 @@ http://streamvideol1.luxnet.ua/news24/news24.stream/chunklist.m3u8
 http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/119/hlsx/pl.m3u8
 #EXTINF:-1 group-title="Украинские каналы",33 канал (Хмельницький)
 https://33news.org/33chanel/live/chunklist_w459617257.m3u8
-#EXTINF:-1 tvg-id="366TV.ua@SD" tvg-logo="https://i.imgur.com/sC0K5BZ.png" group-title="Украинские каналы",36.6 TV
+#EXTINF:-1 tvg-id="wz_ba0f17ff6bd3eafeff" tvg-original="366TV.ua@SD" tvg-logo="https://i.imgur.com/sC0K5BZ.png" group-title="Украинские каналы",36.6 TV
 https://dash2.antik.sk/live/test_tridsatsest_hd_atktv/playlist.m3u8
 #EXTINF:-1 group-title="Украинские каналы",5 Канал HD fas-tv*com
 https://api-tv.ipnet.ua/api/v1/manifest/2118742539.m3u8
@@ -85,15 +85,15 @@ http://vcdn1.produck.company:1935/out/dtv/playlist.m3u8
 #EXTINF:-1 tvg-id="wz_55a5d3ea392de9acc2" tvg-original="EkoTV.ua@SD" tvg-logo="https://i.imgur.com/WovATGb.png" http-user-agent="curl/8.16.0" group-title="Украинские каналы",Eko TV (720p)
 #EXTVLCOPT:http-user-agent=curl/8.16.0
 https://ext.cdn.nashnet.tv/228.0.1.60/index.m3u8
-#EXTINF:-1 tvg-id="wz_3cb60a7407609fe987" group-title="Украинские каналы",Espreso TV
+#EXTINF:-1 tvg-id="wz_9d9be24ab17a426169" group-title="Украинские каналы",Espreso TV
 https://dash3.antik.sk/live/test_espresso/playlist.m3u8
 #EXTINF:-1 tvg-id="wz_b1dc2e0bc592bec8bd" tvg-original="EspresoTV.ua@SD" tvg-logo="https://i.imgur.com/xNatV8K.png" group-title="Украинские каналы",Espreso TV (1080p)
 https://api-tv.ipnet.ua/api/v1/manifest/2118742594.m3u8
-#EXTINF:-1 tvg-id="wz_b630ec5f6399182d75" tvg-original="EWTNUkraine.ua@SD" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/c/c8/EWTN_Logo_and_Wordmark_%282016%29.svg/1920px-EWTN_Logo_and_Wordmark_%282016%29.svg.png" group-title="Украинские каналы",EWTN Ukraine (1080p)
+#EXTINF:-1 tvg-id="wz_ba5ebf968a178fbc47" tvg-original="EWTNUkraine.ua@SD" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/c/c8/EWTN_Logo_and_Wordmark_%282016%29.svg/1920px-EWTN_Logo_and_Wordmark_%282016%29.svg.png" group-title="Украинские каналы",EWTN Ukraine (1080p)
 https://cdn3.wowza.com/1/WjduMm1tYnlwNXQx/M01NV3Uz/hls/live/playlist.m3u8
-#EXTINF:-1 tvg-id="FilmUADrama.ua@SD" tvg-logo="https://i.imgur.com/Hnwsh5d.png" group-title="Украинские каналы",FilmUADrama
+#EXTINF:-1 tvg-id="wz_171bb57b9251a76701" tvg-original="FilmUADrama.ua@SD" tvg-logo="https://i.imgur.com/Hnwsh5d.png" group-title="Украинские каналы",FilmUADrama
 https://dash2.antik.sk/live/test_film_drama_atktv/playlist.m3u8
-#EXTINF:-1 group-title="Украинские каналы",FREE ДОМ
+#EXTINF:-1 tvg-id="wz_e37e6254dc440eab38" group-title="Украинские каналы",FREE ДОМ
 https://dash2.antik.sk/live/test_uatv/playlist.m3u8
 #EXTINF:-1 tvg-id="wz_549f68394f74edd171" tvg-original="FREEDOM.ua@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/FreeDOMUAlogo.svg/960px-FreeDOMUAlogo.svg.png" group-title="Украинские каналы",FREEDOM (1080p)
 https://dash4.antik.sk/live/test_uatv/playlist.m3u8
@@ -108,13 +108,13 @@ https://tv.mediacp.eu:8081/happyradio/index.m3u8
 https://ext.cdn.nashnet.tv/228.0.0.172/index.m3u8
 #EXTINF:-1 tvg-name="ICTV Serialy" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7a/ICTV_Serialy_%282024%29.png" tvg-id="ICTVSerialy.ua" tvg-chno="7" tvg-country="UA" group-title="Украинские каналы",ICTV Serialy
 http://cdnua05.hls.tv/624/hls/f62d71219200da4130d13b21d23fb23c/4896/stream.m3u8
-#EXTINF:-1 tvg-name="ICTV2" tvg-logo="https://i.imgur.com/J4zlRGv.png" tvg-id="ICTV2.ua" tvg-chno="6" tvg-country="UA" group-title="Украинские каналы",ICTV2
+#EXTINF:-1 tvg-id="wz_6bd0ea0a319781e5d4" tvg-original="ICTV2.ua" tvg-name="ICTV2" tvg-logo="https://i.imgur.com/J4zlRGv.png" tvg-chno="6" tvg-country="UA" group-title="Украинские каналы",ICTV2
 http://cdnua05.hls.tv/919/hls/8743361621b245838bee193c9ec28322/4835/stream.m3u8
 #EXTINF:-1 tvg-id="wz_ff879c900d5f4be7f1" tvg-original="InterPlus.ua@SD" tvg-logo="https://i.imgur.com/Y392Hh4.png" group-title="Украинские каналы",Inter+ (720p)
 https://cdn15.live-tv.cloud/ua_infinitas_tv/inter-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="IRT.ua@SD" tvg-logo="https://i.imgur.com/tDTUIRm.png" group-title="Украинские каналы",IRT (720p)
 https://stream.irt.ua/memfs/8fac7cbb-3356-4a03-bb77-4439b727ebd2.m3u8
-#EXTINF:-1 tvg-id="ITV.ua@SD" tvg-logo="https://i.imgur.com/NZdT9yJ.png" group-title="Украинские каналы",ITV (720p)
+#EXTINF:-1 tvg-id="wz_9ba5504d03085ac780" tvg-original="ITV.ua@SD" tvg-logo="https://i.imgur.com/NZdT9yJ.png" group-title="Украинские каналы",ITV (720p)
 http://cdn10.live-tv.od.ua:8081/itvrv/abr/playlist.m3u8
 #EXTINF:-1 tvg-id="IzmailTV.ua@SD" tvg-logo="https://i.imgur.com/CxsUpGz.png" group-title="Украинские каналы",Izmail TV (384p)
 https://cdn10.live-tv.cloud/izod/izod-abr-lq/playlist.m3u8
@@ -128,7 +128,7 @@ https://ext.cdn.nashnet.tv/228.0.0.50/index.m3u8
 #EXTINF:-1 tvg-id="wz_8350ba882c9e2bf983" tvg-original="MyUkrainaPlus.ua@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/%D0%9C%D0%B8-%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B0%2B_%282024%29.svg/250px-%D0%9C%D0%B8-%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B0%2B_%282024%29.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Украинские каналы",like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="General",My Ukraina+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://api-tv.ipnet.ua/api/v1/manifest/2118742680.m3u8
-#EXTINF:-1 tvg-id="ViasatKinoComedy.ua@SD" tvg-logo="https://i.imgur.com/qVYt8kP.png" http-referrer="http://live.tvstitch.com/" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36" group-title="Украинские каналы",like Gecko) Chrome/152.0.0.0 Safari/537.36" group-title="Comedy;Movies",Viasat Kino Comedy
+#EXTINF:-1 tvg-id="wz_1c747cf1b3c546ce0c" tvg-original="ViasatKinoComedy.ua@SD" tvg-logo="https://i.imgur.com/qVYt8kP.png" http-referrer="http://live.tvstitch.com/" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36" group-title="Украинские каналы",like Gecko) Chrome/152.0.0.0 Safari/537.36" group-title="Comedy;Movies",Viasat Kino Comedy
 #EXTVLCOPT:http-referrer=http://live.tvstitch.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
 http://777905.live.tvstitch.com/playlist.m3u8?master=249&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDQvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA1OTk4Mzcmc3Q9UzRPS1VZemNocmREQWhnSTJkTDJ5QQ==
@@ -144,31 +144,31 @@ http://777905.live.tvstitch.com/playlist.m3u8?master=1103&source=aHR0cDovLzE3Ni4
 #EXTVLCOPT:http-referrer=http://live.tvstitch.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
 http://775065.live.tvstitch.com/playlist.m3u8?master=311&source=aHR0cHM6Ly9obHMtY2RuMi5keXZ5YXBwLmNvbS9rb25rdXJlbnQtdWtyYWluYS90cmFja3MtdjFhMS9tb25vLnRzLm0zdTg/dG9rZW49ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SmphR0Z1Ym1Wc1gybGtJam96TVRFc0ltTm9ZVzV1Wld4ZmJtRnRaU0k2SWx4MU1EUXhZVngxTURRelpWeDFNRFF6WkZ4MU1EUXpZVngxTURRME0xeDFNRFEwTUZ4MU1EUXpOVngxTURRelpGeDFNRFEwTWlCY2RUQTBNak5jZFRBME0yRmNkVEEwTkRCY2RUQTBNekJjZFRBME5UZGNkVEEwTTJSY2RUQTBNekFpTENKcGNDSTZJakUzT0M0eE16WXVOREl1TWpJd0lpd2lZMjkxYm5SeWVTSTZJbFZyY21GcGJtVWlMQ0oxYzJWeVgybGtJam8zTkRBM0xDSjFjMlZ5WDNCb2IyNWxJam9pS3pNNE1Ea3pNRGsyTnpReU15SXNJblZ6WlhKZmNtOXNaWE1pT2xzaVkyeHBaVzUwSWwwc0luQnliMlpwYkdWZmFXUWlPalkwTnpFc0luTmxjM05wYjI1ZmFXUWlPaUprTURBNU5tSm1PQzB5TTJVMUxUUmxaVFl0WW1Vek5TMW1PREE0TXpsbFpqbGtPRFFpTENKbGJuWnBjbTl1YldWdWRDSTZJbkJ5YjJSMVkzUnBiMjRpTENKd2JHRjBabTl5YlNJNklrUmxjMnQwYjNBaUxDSjFjMlZ5WDJGblpXNTBJam9pVFc5NmFXeHNZVnd2TlM0d0lDaFhhVzVrYjNkeklFNVVJREV3TGpBN0lGZHBialkwT3lCNE5qUXBJRUZ3Y0d4bFYyVmlTMmwwWEM4MU16Y3VNellnS0V0SVZFMU1MQ0JzYVd0bElFZGxZMnR2S1NCRGFISnZiV1ZjTHpFMU1pNHdMakF1TUNCVFlXWmhjbWxjTHpVek55NHpOaUlzSW1WNGNDSTZNVGM0T0RNek5qTXdOSDAuOGgzdDlhSkFPUjh0djhvX0NZWjlDbHVuaTVvZ2NiRVFVcC1SbThlcUMwNA==
-#EXTINF:-1 tvg-id="LuxTV.ua@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/87/Lux_TV_2.png" http-referrer="http://live.tvstitch.com/" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36" group-title="Украинские каналы",like Gecko) Chrome/152.0.0.0 Safari/537.36" group-title="General",Lux TV (1080p)
+#EXTINF:-1 tvg-id="wz_309979e42e620859aa" tvg-original="LuxTV.ua@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/87/Lux_TV_2.png" http-referrer="http://live.tvstitch.com/" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36" group-title="Украинские каналы",like Gecko) Chrome/152.0.0.0 Safari/537.36" group-title="General",Lux TV (1080p)
 #EXTVLCOPT:http-referrer=http://live.tvstitch.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
 http://777905.live.tvstitch.com/stream.m3u8?channel=431&m=aHR0cHM6Ly9obHMtY2RuMS5keXZ5YXBwLmNvbS9sdXgtdHYvdmlkZW8ubTN1OD90b2tlbj1leUpoYkdjaU9pSklVekkxTmlJc0luUjVjQ0k2SWtwWFZDSjkuZXlKamFHRnVibVZzWDJsa0lqbzBNekVzSW1Ob1lXNXVaV3hmYm1GdFpTSTZJa3hWV0NCVVZpSXNJbWx3SWpvaU1UYzRMakV6Tmk0ME1pNHlNakFpTENKamIzVnVkSEo1SWpvaVZXdHlZV2x1WlNJc0luVnpaWEpmYVdRaU9tNTFiR3dzSW5WelpYSmZjR2h2Ym1VaU9tNTFiR3dzSW5WelpYSmZjbTlzWlhNaU9sdGRMQ0p3Y205bWFXeGxYMmxrSWpwdWRXeHNMQ0p6WlhOemFXOXVYMmxrSWpvaU56ZGpabVUzTkdJdE1USmtaQzAwTTJSbExXSmtNVGt0WVRKaFptUmtabUUwT0RWaElpd2laVzUyYVhKdmJtMWxiblFpT2lKd2NtOWtkV04wYVc5dUlpd2ljR3hoZEdadmNtMGlPaUpFWlhOcmRHOXdJaXdpZFhObGNsOWhaMlZ1ZENJNklrMXZlbWxzYkdGY0x6VXVNQ0FvVjJsdVpHOTNjeUJPVkNBeE1DNHdPeUJYYVc0Mk5Ec2dlRFkwS1NCQmNIQnNaVmRsWWt0cGRGd3ZOVE0zTGpNMklDaExTRlJOVEN3Z2JHbHJaU0JIWldOcmJ5a2dRMmh5YjIxbFhDOHhOVEl1TUM0d0xqQWdVMkZtWVhKcFhDODFNemN1TXpZaUxDSmxlSEFpT2pFM09EZ3hOekk0TnpOOS5GV2NmZDBhOV93dEVONmozWS1GaFNFYzFjbV9uamh1VVZmWjhiZzVLcG84
-#EXTINF:-1 tvg-id="CinePlus.ua@SD" tvg-logo="https://i.imgur.com/SAtdShq.png" http-referrer="http://live.tvstitch.com/" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36" group-title="Украинские каналы",like Gecko) Chrome/152.0.0.0 Safari/537.36" group-title="Movies",Cine+
+#EXTINF:-1 tvg-id="wz_1c415f52a985a3261b" tvg-original="CinePlus.ua@SD" tvg-logo="https://i.imgur.com/SAtdShq.png" http-referrer="http://live.tvstitch.com/" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36" group-title="Украинские каналы",like Gecko) Chrome/152.0.0.0 Safari/537.36" group-title="Movies",Cine+
 #EXTVLCOPT:http-referrer=http://live.tvstitch.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
 http://777905.live.tvstitch.com/playlist.m3u8?master=567&source=aHR0cDovLzE3Ni4xMjIuMTAzLjUxOjcwMDAvY2gzMy90cmFja3MtdjJhMS9tb25vLm0zdTg/bGl2ZT0xJmlwPTE3OC4xMzYuNDIuMjIwJmlkPTk0ODg2NSZzZWNyZXQ9bjF1N3VpMDYmc3NsPTEmMjF5bz0wJmU9MTc5MDc1MjM2MiZzdD12bmp2elZKY2JtUndKMkFzY1l0UWpR
-#EXTINF:-1 tvg-id="CinePlusHit.ua@SD" tvg-logo="https://i.imgur.com/b3FcLU1.png" http-referrer="http://live.tvstitch.com/" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36" group-title="Украинские каналы",like Gecko) Chrome/152.0.0.0 Safari/537.36" group-title="Movies",Cine+ Hit
+#EXTINF:-1 tvg-id="wz_750b83e513d784c3a0" tvg-original="CinePlusHit.ua@SD" tvg-logo="https://i.imgur.com/b3FcLU1.png" http-referrer="http://live.tvstitch.com/" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36" group-title="Украинские каналы",like Gecko) Chrome/152.0.0.0 Safari/537.36" group-title="Movies",Cine+ Hit
 #EXTVLCOPT:http-referrer=http://live.tvstitch.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
 http://777905.live.tvstitch.com/playlist.m3u8?master=539&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDAvdHJhY2tzLXYyYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA3NTI3NDUmc3Q9cVZaQ3Vpd2l3UzEwLW1tMzEwMktDZw==
-#EXTINF:-1 tvg-id="CinePlusLegend.ua@SD" tvg-logo="https://i.imgur.com/QtOfzSH.png" http-referrer="http://live.tvstitch.com/" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36" group-title="Украинские каналы",like Gecko) Chrome/152.0.0.0 Safari/537.36" group-title="Movies",Cine+ Legend
+#EXTINF:-1 tvg-id="wz_57538e2ff062831a80" tvg-original="CinePlusLegend.ua@SD" tvg-logo="https://i.imgur.com/QtOfzSH.png" http-referrer="http://live.tvstitch.com/" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36" group-title="Украинские каналы",like Gecko) Chrome/152.0.0.0 Safari/537.36" group-title="Movies",Cine+ Legend
 #EXTVLCOPT:http-referrer=http://live.tvstitch.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
 http://777905.live.tvstitch.com/playlist.m3u8?master=568&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoMzQvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA3NTI2Mzgmc3Q9RHdRc3AyN2l6V3J1dllqUEZ5aS1yUQ==
-#EXTINF:-1 tvg-id="ViasatKinoWorld.ua@SD" tvg-logo="https://i.imgur.com/GPiE2Rb.png" http-referrer="http://live.tvstitch.com/" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36" group-title="Украинские каналы",like Gecko) Chrome/152.0.0.0 Safari/537.36" group-title="Movies",Viasat Kino World
+#EXTINF:-1 tvg-id="wz_645321c2759dad9c0e" tvg-original="ViasatKinoWorld.ua@SD" tvg-logo="https://i.imgur.com/GPiE2Rb.png" http-referrer="http://live.tvstitch.com/" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36" group-title="Украинские каналы",like Gecko) Chrome/152.0.0.0 Safari/537.36" group-title="Movies",Viasat Kino World
 #EXTVLCOPT:http-referrer=http://live.tvstitch.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
 http://777905.live.tvstitch.com/playlist.m3u8?master=102&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDgvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA1OTk5NDcmc3Q9N3ROblpCZy02WTBka1RuekRIZjU0QQ==
-#EXTINF:-1 tvg-id="wz_579028a24c7b0c4119" tvg-original="ViasatSerial.ua@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7d/Viasat_Serial.svg" http-referrer="http://live.tvstitch.com/" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36" group-title="Украинские каналы",like Gecko) Chrome/152.0.0.0 Safari/537.36" group-title="Movies;Series",Viasat Serial
+#EXTINF:-1 tvg-id="wz_f728832cc1fb8d31da" tvg-original="ViasatSerial.ua@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7d/Viasat_Serial.svg" http-referrer="http://live.tvstitch.com/" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36" group-title="Украинские каналы",like Gecko) Chrome/152.0.0.0 Safari/537.36" group-title="Movies;Series",Viasat Serial
 #EXTVLCOPT:http-referrer=http://live.tvstitch.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
 http://777905.live.tvstitch.com/playlist.m3u8?master=599&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDUvdHJhY2tzLXYyYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA2MDExNzAmc3Q9VS12czVHQmhOdF9WQXJ4bHVYVzR2dw==
-#EXTINF:-1 tvg-id="RAZ3.ua@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bb/Raz_3_%282026%29.png" http-referrer="http://live.tvstitch.com/" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36" group-title="Украинские каналы",like Gecko) Chrome/152.0.0.0 Safari/537.36" group-title="Undefined",RAZ 3 (720p)
+#EXTINF:-1 tvg-id="wz_dd7c7deb57401980ea" tvg-original="RAZ3.ua@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bb/Raz_3_%282026%29.png" http-referrer="http://live.tvstitch.com/" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36" group-title="Украинские каналы",like Gecko) Chrome/152.0.0.0 Safari/537.36" group-title="Undefined",RAZ 3 (720p)
 #EXTVLCOPT:http-referrer=http://live.tvstitch.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
 http://777905.live.tvstitch.com/playlist.m3u8?master=180&source=aHR0cDovLzE3Ni4xMjIuMTAzLjUxOjcwMDAvY2g2NS90cmFja3MtdjJhMS9tb25vLm0zdTg/bGl2ZT0xJmlwPTE3OC4xMzYuNDIuMjIwJmlkPTk0ODg2NSZzZWNyZXQ9bjF1N3VpMDYmc3NsPTEmMjF5bz0wJmU9MTc5MDcxMDcwMCZzdD1MXzZYc2M4elNra3RCaWYyVzU1dWF3
@@ -179,7 +179,7 @@ http://777905.live.tvstitch.com/playlist.m3u8?master=77&source=aHR0cDovLzE3Ni4xM
 #EXTINF:-1 tvg-id="AvtoradioUkraine.ua@SD" tvg-logo="https://i.imgur.com/4m6ZnU3.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Украинские каналы",like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Auto",Avtoradio Ukraine
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://138.201.201.47//playlist.php?id=avtoradio_fm
-#EXTINF:-1 tvg-id="ViasatKinoComedy.ua@SD" tvg-logo="https://i.imgur.com/qVYt8kP.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Украинские каналы",like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Comedy;Movies",Viasat Kino Comedy
+#EXTINF:-1 tvg-id="wz_1c747cf1b3c546ce0c" tvg-original="ViasatKinoComedy.ua@SD" tvg-logo="https://i.imgur.com/qVYt8kP.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Украинские каналы",like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Comedy;Movies",Viasat Kino Comedy
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://138.201.201.47/playlist.php?id=viasat_comedy
 #EXTINF:-1 tvg-id="wz_ff879c900d5f4be7f1" tvg-original="InterPlus.ua@HD" tvg-logo="https://i.imgur.com/Y392Hh4.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Украинские каналы",like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="General",Inter+ HD
@@ -188,13 +188,13 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h305/stream.m3u8
 #EXTINF:-1 tvg-id="SuspilneDonbas.ua@SD" tvg-logo="https://i.imgur.com/GPXrpJC.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Украинские каналы",like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="General",Suspilne. Donbas
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://138.201.201.47/playlist.php?id=suspilne-donbas
-#EXTINF:-1 tvg-id="ViasatKino.ua@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2b/Viasat_Kino_Logo_2025.svg" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Украинские каналы",like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Movies",Viasat Kino (Ukraine)
+#EXTINF:-1 tvg-id="wz_4de03fe77f1d90222f" tvg-original="ViasatKino.ua@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2b/Viasat_Kino_Logo_2025.svg" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Украинские каналы",like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Movies",Viasat Kino (Ukraine)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://138.201.201.47/playlist.php?id=viasat_kino
-#EXTINF:-1 tvg-id="ViasatKinoAction.ua@SD" tvg-logo="https://i.imgur.com/HwsNIDK.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Украинские каналы",like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Movies",Viasat Kino Action
+#EXTINF:-1 tvg-id="wz_283c3b5cdcb87df48e" tvg-original="ViasatKinoAction.ua@SD" tvg-logo="https://i.imgur.com/HwsNIDK.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Украинские каналы",like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Movies",Viasat Kino Action
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://138.201.201.47/playlist.php?id=viasat_action
-#EXTINF:-1 tvg-id="ViasatKinoWorld.ua@SD" tvg-logo="https://i.imgur.com/GPiE2Rb.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Украинские каналы",like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Movies",Viasat Kino World
+#EXTINF:-1 tvg-id="wz_645321c2759dad9c0e" tvg-original="ViasatKinoWorld.ua@SD" tvg-logo="https://i.imgur.com/GPiE2Rb.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Украинские каналы",like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Movies",Viasat Kino World
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://138.201.201.47/playlist.php?id=viasat_world
 #EXTINF:-1 tvg-id="PravdaTUTLviv.ua@SD" tvg-logo="https://i.imgur.com/IloW37o.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Украинские каналы",like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Undefined",PravdaTUT Lviv
@@ -204,7 +204,7 @@ http://138.201.201.47//playlist.php?id=pravda_lviv
 https://streaming.televizor-24-tochka.ru/live/29.m3u8
 #EXTINF:-1 tvg-id="wz_18a46e4c0533669c2c" tvg-original="Mega.ua" tvg-name="Mega" tvg-logo="https://i.imgur.com/F1v69tn.png" tvg-chno="18" tvg-country="UA" group-title="Украинские каналы",Mega
 https://cdn15.live-tv.cloud/ua_infinitas_tv/mega-abr/playlist.m3u8
-#EXTINF:-1 tvg-id="MegogoMusic.ua@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/04/MEGOGO_Music_%28%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%29.png" http-user-agent="curl/8.16.0" group-title="Украинские каналы",Megogo Music
+#EXTINF:-1 tvg-id="wz_819d2f3eee12bea7d1" tvg-original="MegogoMusic.ua@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/04/MEGOGO_Music_%28%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%29.png" http-user-agent="curl/8.16.0" group-title="Украинские каналы",Megogo Music
 #EXTVLCOPT:http-user-agent=curl/8.16.0
 https://ext.cdn.nashnet.tv/228.0.2.214/index.m3u8
 #EXTINF:-1 tvg-id="Muzvar.ua@SD" tvg-logo="https://i.imgur.com/Klu5k9U.png" group-title="Украинские каналы",Muzvar (1080p)
@@ -229,7 +229,7 @@ https://api-tv.ipnet.ua/api/v1/manifest/2118742505.m3u8
 https://live.1tv.od.ua/stream1/channel1/playlist.m3u8
 #EXTINF:-1 tvg-id="PervyygorodskoyOdessa.ua@SD" tvg-logo="https://i.imgur.com/8qdc6aO.png" group-title="Украинские каналы",Pervyy gorodskoy. Odessa (576p)
 http://91.194.79.46:8081/stream2/channel2/playlist.m3u8
-#EXTINF:-1 tvg-id="wz_1fa146a59da6c4c4c5" tvg-original="PTV.ua@SD" tvg-logo="https://i.imgur.com/WDHoSVz.png" group-title="Украинские каналы",PTV (Ukraine) (720p)
+#EXTINF:-1 tvg-id="wz_2a61f729a7a2180e0a" tvg-original="PTV.ua@SD" tvg-logo="https://i.imgur.com/WDHoSVz.png" group-title="Украинские каналы",PTV (Ukraine) (720p)
 https://cdn15.live-tv.cloud/ua_infinitas_tv/hrpl-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="wz_820a2356474ed13025" tvg-original="RadaTV.ua@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Rada_TV_%282021%29.svg/960px-Rada_TV_%282021%29.svg.png" group-title="Украинские каналы",Rada TV (720p)
 https://cdn15.live-tv.cloud/ua_infinitas_tv/rada-abr/playlist.m3u8
@@ -268,17 +268,17 @@ https://hls.cdn.ua/tva.ua_live/livestream/chunklist_.m3u8
 http://hls.cdn.ua/tva.ua_live/livestream/chunklist_w396178779.m3u8
 #EXTINF:-1 tvg-id="TvoyeKinoAction.ua@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/51/%D0%A2%D0%B2%D0%BE%D1%94_%D0%BA%D1%96%D0%BD%D0%BE_Action_2025.png" group-title="Украинские каналы",Tvoye Kino Action
 http://194.213.121.1:4321/udp/228.0.3.174:1234
-#EXTINF:-1 tvg-id="UTravel.ua@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/U_Travel.svg/1920px-U_Travel.svg.png" group-title="Украинские каналы",U Travel
+#EXTINF:-1 tvg-id="wz_0730153e1ada9464b4" tvg-original="UTravel.ua@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/U_Travel.svg/1920px-U_Travel.svg.png" group-title="Украинские каналы",U Travel
 http://194.213.121.1:4321/udp/228.0.0.42:1234
 #EXTINF:-1 tvg-name="XSport" tvg-logo="https://i.imgur.com/CHDcfrT.png" tvg-id="XSport.ua" tvg-chno="23" tvg-country="UA" group-title="Украинские каналы",XSport Ⓢ
 http://cdnua05.hls.tv/946/hls/8743361621b245838bee193c9ec28322/3999/stream.m3u8
 #EXTINF:-1 tvg-id="wz_f48ab39bd8630fdc82" group-title="Украинские каналы",Армія TB
 http://portal.ott.pink/C5UK_ArmyTVHD/index.m3u8?token=927E03BF1A83DF5DE6628CAF78BA2C13
-#EXTINF:-1 tvg-name="ДІМ" tvg-logo="https://i.imgur.com/3cjaXIF.png" tvg-id="DIM.ua" tvg-chno="3" tvg-country="UA" group-title="Украинские каналы",ДІМ
+#EXTINF:-1 tvg-id="wz_90d2e519c9624a0a06" tvg-original="DIM.ua" tvg-name="ДІМ" tvg-logo="https://i.imgur.com/3cjaXIF.png" tvg-chno="3" tvg-country="UA" group-title="Украинские каналы",ДІМ
 https://dash2.antik.sk/live/telekanal_dim/playlist.m3u8
 #EXTINF:-1 group-title="Украинские каналы",ЗАКОН ТВ+
 http://195.189.60.253/zakon_tv_hd/video.m3u8
-#EXTINF:-1 group-title="Украинские каналы",МАСОН ТВ
+#EXTINF:-1 tvg-id="wz_37f695f331411d421d" group-title="Украинские каналы",МАСОН ТВ
 http://195.189.60.253/mason_tv_hd/video.m3u8
 #EXTINF:-1 group-title="Украинские каналы",НТК Коломия
 https://stream.ntktv.ua/s/ntk/ntk.m3u8?cur=tva.org.ua&key=3i277
@@ -288,45 +288,45 @@ http://91.226.35.134:8081/PK
 https://cdn1.live-tv.cloud/1tvkr/1tvkr-abr-lq/playlist.m3u8
 #EXTINF:-1 tvg-id="wz_e2005d1ecaa34141c8" tvg-original="PixelTV.ua" tvg-name="Піксель TV" tvg-logo="https://i.imgur.com/ECro8Ah.png" tvg-chno="25" tvg-country="UA" group-title="Украинские каналы",Піксель TV
 https://cdn15.live-tv.cloud/ua_infinitas_tv/pixel-abr/playlist.m3u8
-#EXTINF:-1 tvg-id="wz_820a2356474ed13025" group-title="Украинские каналы",Рада
+#EXTINF:-1 tvg-id="wz_0bf2a5678e657f497b" group-title="Украинские каналы",Рада
 https://api-tv.ipnet.ua/api/v1/manifest/1312714970.m3u8
-#EXTINF:-1 tvg-id="wz_820a2356474ed13025" group-title="Украинские каналы",Рада HD (UA)
+#EXTINF:-1 tvg-id="wz_0bf2a5678e657f497b" group-title="Украинские каналы",Рада HD (UA)
 http://portal.ott.pink/C5UK_RadaHD/index.m3u8?token=B0B73593320445A22451378DF37B3E76
-#EXTINF:-1 group-title="Украинские каналы",СК1 (Житомир)
+#EXTINF:-1 tvg-id="wz_9e5cf907d58e35cde3" group-title="Украинские каналы",СК1 (Житомир)
 http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt-abr-lq/playlist.m3u8
 #EXTINF:-1 tvg-id="wz_f5e939f8c0509efabc" tvg-original="SuspilneKropyvnytskyi.ua" tvg-name="Суспільне Kropyvnytskyi" tvg-logo="https://i.imgur.com/zzYJr87.png" tvg-chno="8" tvg-country="UA" group-title="Украинские каналы",Суспільне Kropyvnytskyi
 http://cdnua05.hls.tv/650/hls/f62d71219200da4130d13b21d23fb23c/4788/stream.m3u8
-#EXTINF:-1 tvg-id="wz_0551d5d2575f3b73d4" tvg-original="SuspilneDnipro.ua" tvg-name="Суспільне Дніпро" tvg-logo="https://i.imgur.com/nMHd9FK.png" tvg-chno="2" tvg-country="UA" group-title="Украинские каналы",Суспільне Дніпро
+#EXTINF:-1 tvg-id="wz_a565a92292b687daee" tvg-original="SuspilneDnipro.ua" tvg-name="Суспільне Дніпро" tvg-logo="https://i.imgur.com/nMHd9FK.png" tvg-chno="2" tvg-country="UA" group-title="Украинские каналы",Суспільне Дніпро
 http://cdnua05.hls.tv/648/hls/f62d71219200da4130d13b21d23fb23c/4786/stream.m3u8
-#EXTINF:-1 tvg-id="wz_9ab92e725efc13475e" tvg-original="SuspilneZhytomyr.ua" tvg-name="Суспільне Житомир" tvg-logo="https://i.imgur.com/lCv1Xaq.png" tvg-chno="3" tvg-country="UA" group-title="Украинские каналы",Суспільне Житомир Ⓢ
+#EXTINF:-1 tvg-id="wz_a5100936f733dc3af9" tvg-original="SuspilneZhytomyr.ua" tvg-name="Суспільне Житомир" tvg-logo="https://i.imgur.com/lCv1Xaq.png" tvg-chno="3" tvg-country="UA" group-title="Украинские каналы",Суспільне Житомир Ⓢ
 http://cdnua05.hls.tv/647/hls/f62d71219200da4130d13b21d23fb23c/4787/stream.m3u8
-#EXTINF:-1 tvg-id="wz_dec34757de46f22e2e" tvg-original="suspilne-kiiv" tvg-name="Суспільне Київ" group-title="Украинские каналы",Суспільне Київ
+#EXTINF:-1 tvg-id="wz_9230541b35845e6514" tvg-original="suspilne-kiiv" tvg-name="Суспільне Київ" group-title="Украинские каналы",Суспільне Київ
 http://138.201.201.47//playlist.php?id=suspilne-kiiv
-#EXTINF:-1 tvg-id="wz_dec34757de46f22e2e" tvg-original="33761" tvg-rec="0" catchup-days="0" tvg-logo="http://epg.propg.net/img/channel_icons/33761.png" group-title="Украинские каналы",Суспільне Київ
+#EXTINF:-1 tvg-id="wz_9230541b35845e6514" tvg-original="33761" tvg-rec="0" catchup-days="0" tvg-logo="http://epg.propg.net/img/channel_icons/33761.png" group-title="Украинские каналы",Суспільне Київ
 http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/33761/hlsx/pl.m3u8
-#EXTINF:-1 tvg-name="Суспільне Київ HD" group-title="Украинские каналы",Суспільне Київ HD
+#EXTINF:-1 tvg-id="wz_9230541b35845e6514" tvg-name="Суспільне Київ HD" group-title="Украинские каналы",Суспільне Київ HD
 http://s2.00x00.es/10615/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-id="wz_12134a63cf51f3c36e" tvg-original="38016" tvg-rec="0" catchup-days="0" tvg-logo="http://epg.propg.net/img/channel_icons/38016.png" group-title="Украинские каналы",Суспільне Культура
+#EXTINF:-1 tvg-id="wz_76f9bb2f50b7dfe555" tvg-original="38016" tvg-rec="0" catchup-days="0" tvg-logo="http://epg.propg.net/img/channel_icons/38016.png" group-title="Украинские каналы",Суспільне Культура
 http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/38016/hlsx/pl.m3u8
-#EXTINF:-1 tvg-name="Суспільне Культура HD" group-title="Украинские каналы",Суспільне Культура HD
+#EXTINF:-1 tvg-id="wz_76f9bb2f50b7dfe555" tvg-name="Суспільне Культура HD" group-title="Украинские каналы",Суспільне Культура HD
 http://s2.00x00.es/20937/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-id="wz_c982707197204cd398" tvg-original="SuspilneOdesa.ua" tvg-name="Суспільне Одеса" tvg-logo="https://i.imgur.com/giTdUK9.png" tvg-chno="4" tvg-country="UA" group-title="Украинские каналы",Суспільне Одеса Ⓢ
+#EXTINF:-1 tvg-id="wz_6e2800e2df7b5083ff" tvg-original="SuspilneOdesa.ua" tvg-name="Суспільне Одеса" tvg-logo="https://i.imgur.com/giTdUK9.png" tvg-chno="4" tvg-country="UA" group-title="Украинские каналы",Суспільне Одеса Ⓢ
 http://cdnua05.hls.tv/653/hls/f62d71219200da4130d13b21d23fb23c/4833/stream.m3u8
 #EXTINF:-1 group-title="Украинские каналы",Суспільне Перший (T2) (UA)
 http://portal.ott.pink/C5UK_SyspilnePershiyT2/index.m3u8?token=B0B73593320445A22451378DF37B3E76
-#EXTINF:-1 tvg-id="wz_b0a77ccf30b67a1594" tvg-original="52093" tvg-rec="0" catchup-days="0" tvg-logo="http://epg.propg.net/img/channel_icons/52093.png" group-title="Украинские каналы",Суспільне Спорт
+#EXTINF:-1 tvg-id="wz_c0939b12e7a50caa4f" tvg-original="52093" tvg-rec="0" catchup-days="0" tvg-logo="http://epg.propg.net/img/channel_icons/52093.png" group-title="Украинские каналы",Суспільне Спорт
 http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/52093/hlsx/pl.m3u8
-#EXTINF:-1 group-title="Украинские каналы",СУСПІЛЬНЕ СУМИ HD
+#EXTINF:-1 tvg-id="wz_d9b5ed52aa32dccb2f" group-title="Украинские каналы",СУСПІЛЬНЕ СУМИ HD
 http://194.213.121.1:4321/udp/228.0.4.116:1234
-#EXTINF:-1 tvg-id="wz_0a581c3fc1415990b4" tvg-original="SuspilneSumy.ua" tvg-name="Суспільне Суми" tvg-logo="https://i.imgur.com/U5GQiUz.png" tvg-chno="5" tvg-country="UA" group-title="Украинские каналы",Суспільне Суми Ⓢ
+#EXTINF:-1 tvg-id="wz_d9b5ed52aa32dccb2f" tvg-original="SuspilneSumy.ua" tvg-name="Суспільне Суми" tvg-logo="https://i.imgur.com/U5GQiUz.png" tvg-chno="5" tvg-country="UA" group-title="Украинские каналы",Суспільне Суми Ⓢ
 http://cdnua05.hls.tv/630/hls/f62d71219200da4130d13b21d23fb23c/4798/stream.m3u8
-#EXTINF:-1 tvg-id="wz_4a423df4ba2676b43c" tvg-original="SuspilneTernopil.ua" tvg-name="Суспільне Тернопіль" tvg-logo="https://i.imgur.com/rxXyCY7.png" tvg-chno="11" tvg-country="UA" group-title="Украинские каналы",Суспільне Тернопіль
+#EXTINF:-1 tvg-id="wz_05fcb8b948cd2672b5" tvg-original="SuspilneTernopil.ua" tvg-name="Суспільне Тернопіль" tvg-logo="https://i.imgur.com/rxXyCY7.png" tvg-chno="11" tvg-country="UA" group-title="Украинские каналы",Суспільне Тернопіль
 http://cdnua05.hls.tv/647/hls/f62d71219200da4130d13b21d23fb23c/4789/stream.m3u8
-#EXTINF:-1 tvg-id="wz_dc90478d55b4b1ddd0" tvg-original="SuspilneKhmelnytskyi.ua" tvg-name="Суспільне Хмельницький" tvg-logo="https://i.imgur.com/uoTcTbU.png" tvg-chno="6" tvg-country="UA" group-title="Украинские каналы",Суспільне Хмельницький Ⓢ
+#EXTINF:-1 tvg-id="wz_980f3aa70a42eed358" tvg-original="SuspilneKhmelnytskyi.ua" tvg-name="Суспільне Хмельницький" tvg-logo="https://i.imgur.com/uoTcTbU.png" tvg-chno="6" tvg-country="UA" group-title="Украинские каналы",Суспільне Хмельницький Ⓢ
 http://cdnua05.hls.tv/632/hls/f62d71219200da4130d13b21d23fb23c/4800/stream.m3u8
-#EXTINF:-1 tvg-id="wz_1c2354e831e8b622ed" tvg-original="SuspilneChernivtsi.ua" tvg-name="Суспільне Чернівці" tvg-logo="https://i.imgur.com/mzYRGp2.png" tvg-chno="7" tvg-country="UA" group-title="Украинские каналы",Суспільне Чернівці Ⓢ
+#EXTINF:-1 tvg-id="wz_9ce698570e69ef18b1" tvg-original="SuspilneChernivtsi.ua" tvg-name="Суспільне Чернівці" tvg-logo="https://i.imgur.com/mzYRGp2.png" tvg-chno="7" tvg-country="UA" group-title="Украинские каналы",Суспільне Чернівці Ⓢ
 http://cdnua05.hls.tv/643/hls/f62d71219200da4130d13b21d23fb23c/4790/stream.m3u8
-#EXTINF:-1 tvg-id="wz_7b3b9108003bef58aa" tvg-original="SuspilneChernihiv.ua" tvg-name="Суспільне Чернігів" tvg-logo="https://i.imgur.com/WBChVXj.png" tvg-chno="12" tvg-country="UA" group-title="Украинские каналы",Суспільне Чернігів
+#EXTINF:-1 tvg-id="wz_8d09821b79cf169803" tvg-original="SuspilneChernihiv.ua" tvg-name="Суспільне Чернігів" tvg-logo="https://i.imgur.com/WBChVXj.png" tvg-chno="12" tvg-country="UA" group-title="Украинские каналы",Суспільне Чернігів
 http://cdnua05.hls.tv/645/hls/f62d71219200da4130d13b21d23fb23c/4791/stream.m3u8
 #EXTINF:-1 group-title="Украинские каналы",Сфера ТВ
 http://cdn10.live-tv.od.ua:8081/sferarv/720p/playlist.m3u8
@@ -334,7 +334,7 @@ http://cdn10.live-tv.od.ua:8081/sferarv/720p/playlist.m3u8
 http://rtsp.cdn.ua/tva.ua_live/_definst_/livestream/playlist.m3u8
 #EXTINF:-1 group-title="Украинские каналы",ТВА tva*org-ua
 http://hls.cdn.ua/tva.ua_live/_definst_/livestream/playlist.m3u8
-#EXTINF:-1 tvg-name="Уніан Серіал HD" group-title="Украинские каналы",Уніан Серіал HD
+#EXTINF:-1 tvg-id="wz_33092343401a0fd9b4" tvg-name="Уніан Серіал HD" group-title="Украинские каналы",Уніан Серіал HD
 http://s2.00x00.es/10622/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 group-title="Украинские каналы",Чернівецький Промінь HD
 http://langate.tv/promin/live_720/index.m3u8
@@ -3928,7 +3928,7 @@ https://live.uspeh.my/8329/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 https://live.uspeh.my/8382/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 group-title="Спорт",setanta2 🇬🇪
 http://85.117.61.84/setanta2/index.m3u8
-#EXTINF:-1 group-title="Спорт",setanta3
+#EXTINF:-1 tvg-id="wz_8d3c11bba8b5079b8c" group-title="Спорт",setanta3
 http://85.117.61.84/setanta3/index.m3u8
 #EXTINF:-1 tvg-id="wz_35cb0b13737b1ea809" tvg-original="Sport 1 UA"  tvg-logo="https://icon.uspeh.my/icon/%D0%A1%D0%BF%D0%BE%D1%80%D1%82-1%20UA.png" catchup-days="0" group-title="Спорт",Sport 1 UA
 https://live.uspeh.my/8234/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
@@ -6312,7 +6312,7 @@ https://media.voceabasarabiei.md/vocea/bitrate_1080p.m3u8
 https://svs.itworkscdn.net/vdltvlive/vdltv.smil/playlist.m3u8
 #EXTINF:-1 group-title="Другие",Volia CINE+ Legend
 http://194.213.121.1:4321/udp/228.0.0.149:1234
-#EXTINF:-1 tvg-name="Východoceská TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/tv-v1-cz.png" tvg-id="V1.cz" tvg-chno="37" tvg-country="CZ" group-title="Другие",Východoceská TV
+#EXTINF:-1 tvg-id="wz_5d537aa216c6f46c0a" tvg-original="V1.cz" tvg-name="Východoceská TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/tv-v1-cz.png" tvg-chno="37" tvg-country="CZ" group-title="Другие",Východoceská TV
 https://stream.polar.cz/vctv/vctvlive-1/playlist.m3u8
 #EXTINF:-1 tvg-name="W Polsce PL (720p)" tvg-logo="https://i.imgur.com/HQ8UyhL.png" tvg-id="WPolscePL.pl" tvg-chno="183" tvg-country="PL" group-title="Другие",W Polsce PL (720p)
 https://str.onnetwork.tv/hls/onnet-358726_hi/index.m3u8
@@ -6370,11 +6370,11 @@ http://185.76.10.53:8080/srv5/blokbaster_hd/tracks-v1a1/mono.m3u8?cid=144&did=53
 https://flussonic.mkpnet.ru/tv-319cadb3fff5fb3e/video.m3u8
 #EXTINF:-1 tvg-id="wz_1bebd89c693259a2ef" group-title="Другие",Большая Азия
 https://flussonic.mkpnet.ru/tv-d5d21f78cdf69c47/video.m3u8
-#EXTINF:-1 tvg-name="Бігуді" group-title="Другие",Бігуді
+#EXTINF:-1 tvg-id="wz_5ae335a3a418e9bdeb" tvg-name="Бігуді" group-title="Другие",Бігуді
 http://s2.00x00.es/10628/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-rec="0" catchup-days="0" tvg-id="54882" tvg-logo="http://epg.propg.net/img/channel_icons/54882.png" group-title="Другие",Бігуді
+#EXTINF:-1 tvg-id="wz_5ae335a3a418e9bdeb" tvg-original="54882" tvg-rec="0" catchup-days="0" tvg-logo="http://epg.propg.net/img/channel_icons/54882.png" group-title="Другие",Бігуді
 http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/54882/hlsx/pl.m3u8
-#EXTINF:-1 tvg-id="Бігуді UA"  tvg-logo="https://icon.uspeh.my/icon/%D0%91%D1%96%D0%B3%D1%83%D0%B4%D1%96%20UA.png" catchup-days="0" group-title="Другие",Бігуді UA
+#EXTINF:-1 tvg-id="wz_5ae335a3a418e9bdeb" tvg-original="Бігуді UA"  tvg-logo="https://icon.uspeh.my/icon/%D0%91%D1%96%D0%B3%D1%83%D0%B4%D1%96%20UA.png" catchup-days="0" group-title="Другие",Бігуді UA
 https://live.uspeh.my/9328/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-name="Бікіні" group-title="Другие",Бікіні
 http://s2.00x00.es/20946/index.m3u8?token=0C0BB8C458E3
@@ -6691,7 +6691,7 @@ https://flussonic.mkpnet.ru/tv-b9f0884f9a81b8c6/video.m3u8
 http://185.76.10.53:8080/srv5/sts_love/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
 #EXTINF:-1 group-title="Другие",Суббота
 https://flussonic.mkpnet.ru/tv-2e0a7cc949958b60/video.m3u8
-#EXTINF:-1 tvg-id="wz_95d562bd0025d2cf70" group-title="Другие",Супергерои
+#EXTINF:-1 tvg-id="wz_9d1b38510c3a5600fd" group-title="Другие",Супергерои
 http://185.46.16.239:8000/National_Geographic_HD
 #EXTINF:-1 tvg-rec="0" catchup-days="0" tvg-id="54629" tvg-logo="http://epg.propg.net/img/channel_icons/54629.png" group-title="Другие",Суспiльне Одеса
 http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/54629/hlsx/pl.m3u8
