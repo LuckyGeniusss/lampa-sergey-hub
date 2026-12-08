@@ -1,11 +1,12 @@
 {
   "streams": 3343,
-  "assigned": 809,
-  "with_programme": 635,
+  "assigned": 803,
+  "with_programme": 637,
   "methods": {
     "exact": 60,
-    "id": 202,
-    "name": 484,
+    "id": 193,
+    "ua_alias": 38,
+    "name": 449,
     "movie_exact": 63
   },
   "groups": {
@@ -13,12 +14,12 @@
       "mapped": 2
     },
     "Украинские каналы": {
-      "mapped": 76,
-      "unmatched": 71
+      "mapped": 69,
+      "unmatched": 78
     },
     "Русскоязычные каналы": {
-      "mapped": 125,
-      "unmatched": 261
+      "mapped": 124,
+      "unmatched": 262
     },
     "Фильмы": {
       "unmatched": 921,
@@ -36,8 +37,8 @@
       "mapped": 31
     },
     "Новости": {
-      "mapped": 24,
-      "unmatched": 70
+      "mapped": 25,
+      "unmatched": 69
     },
     "Спорт": {
       "mapped": 24,
@@ -48,42 +49,41 @@
       "unmatched": 42
     },
     "Развлечения": {
-      "unmatched": 21,
-      "mapped": 16
+      "unmatched": 22,
+      "mapped": 15
     },
     "Иностранные каналы": {
       "unmatched": 375,
       "mapped": 88
     },
     "Другие": {
-      "unmatched": 534,
-      "mapped": 310
+      "unmatched": 532,
+      "mapped": 312
     }
   },
-  "programmes": 69270,
+  "programmes": 70059,
   "by_source": {
-    "lite": 26447,
-    "ua": 321,
-    "ie": 266,
-    "uk": 1072,
-    "ru": 1631,
-    "gb": 5930,
-    "world": 1571,
-    "de": 983,
-    "fr": 993,
-    "pl": 3184,
-    "es": 1013,
-    "it": 3239,
-    "nl": 2770,
-    "programtv": 1006,
-    "dearua": 464,
+    "lite": 26320,
+    "ua": 2901,
+    "ie": 267,
+    "uk": 1081,
+    "ru": 1430,
+    "gb": 5933,
+    "world": 1569,
+    "de": 974,
+    "fr": 1019,
+    "pl": 3158,
+    "es": 922,
+    "it": 3194,
+    "nl": 2786,
+    "dearua": 569,
     "dearru": 183,
-    "dearus": 4848,
-    "sharecz": 1341,
-    "sharetr": 410,
-    "sharero": 944,
-    "sharept": 147,
-    "bcu": 10507
+    "dearus": 5154,
+    "sharecz": 1489,
+    "sharetr": 411,
+    "sharero": 965,
+    "sharept": 139,
+    "bcu": 9595
   },
-  "epg_gzip_bytes": 6358064
+  "epg_gzip_bytes": 6225244
 }
