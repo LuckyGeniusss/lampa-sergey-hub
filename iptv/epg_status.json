@@ -1,12 +1,12 @@
 {
   "streams": 3343,
-  "assigned": 807,
-  "with_programme": 641,
+  "assigned": 808,
+  "with_programme": 642,
   "methods": {
     "exact": 60,
-    "id": 197,
+    "id": 199,
     "ua_alias": 38,
-    "name": 449,
+    "name": 448,
     "movie_exact": 63
   },
   "groups": {
@@ -18,8 +18,8 @@
       "unmatched": 78
     },
     "Русскоязычные каналы": {
-      "mapped": 124,
-      "unmatched": 262
+      "mapped": 126,
+      "unmatched": 260
     },
     "Фильмы": {
       "unmatched": 921,
@@ -33,8 +33,8 @@
       "unmatched": 59
     },
     "Документальные": {
-      "unmatched": 54,
-      "mapped": 31
+      "unmatched": 55,
+      "mapped": 30
     },
     "Новости": {
       "mapped": 25,
@@ -49,41 +49,42 @@
       "unmatched": 41
     },
     "Развлечения": {
-      "unmatched": 22,
-      "mapped": 15
+      "unmatched": 21,
+      "mapped": 16
     },
     "Иностранные каналы": {
       "unmatched": 375,
       "mapped": 88
     },
     "Другие": {
-      "unmatched": 530,
-      "mapped": 314
+      "unmatched": 531,
+      "mapped": 313
     }
   },
-  "programmes": 69489,
+  "programmes": 66514,
   "by_source": {
-    "lite": 26028,
-    "ua": 3218,
-    "ie": 229,
-    "uk": 1068,
-    "ru": 1610,
-    "gb": 5597,
-    "world": 1583,
-    "de": 1170,
-    "fr": 989,
-    "pl": 3251,
-    "es": 906,
-    "it": 3210,
-    "nl": 2792,
-    "dearua": 533,
-    "dearru": 195,
-    "dearus": 5580,
-    "sharecz": 1409,
-    "sharetr": 394,
-    "sharero": 970,
-    "sharept": 148,
-    "bcu": 8609
+    "lite": 25227,
+    "ua": 2899,
+    "ie": 230,
+    "uk": 1064,
+    "ru": 1643,
+    "gb": 5595,
+    "world": 1619,
+    "de": 1148,
+    "fr": 1018,
+    "pl": 3249,
+    "es": 986,
+    "it": 3195,
+    "nl": 2766,
+    "programtv": 575,
+    "dearua": 400,
+    "dearru": 154,
+    "dearus": 4121,
+    "sharecz": 1391,
+    "sharetr": 374,
+    "sharero": 909,
+    "sharept": 155,
+    "bcu": 7796
   },
-  "epg_gzip_bytes": 6173558
+  "epg_gzip_bytes": 6079925
 }
