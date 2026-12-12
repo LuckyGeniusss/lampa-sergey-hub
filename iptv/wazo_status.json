@@ -1,71 +1,71 @@
 {
-  "date_utc": "2026-12-06T06:28:12Z",
-  "checked": 6797,
-  "working": 3343,
+  "date_utc": "2026-12-12T20:11:31Z",
+  "checked": 7211,
+  "working": 3326,
   "groups": {
-    "Украинские каналы": 147,
-    "Русскоязычные каналы": 386,
-    "Детские": 93,
-    "Сериалы": 89,
-    "Новости": 94,
-    "Музыка": 58,
-    "Другие": 844,
-    "Развлечения": 37,
-    "Спорт": 61,
-    "Документальные": 85,
-    "Фильмы": 984,
+    "Украинские каналы": 132,
+    "Русскоязычные каналы": 310,
+    "Фильмы": 982,
+    "Детские": 107,
+    "Сериалы": 93,
+    "Музыка": 64,
+    "Другие": 907,
+    "Развлечения": 39,
+    "Спорт": 60,
+    "Новости": 91,
+    "Документальные": 89,
     "Ирландские каналы": 2,
-    "Иностранные каналы": 463
+    "Иностранные каналы": 450
   },
   "ireland_verified": 2,
   "unified_playlist": "iptv/wazo_tv.m3u",
   "by_source": {
-    "UA IPTV-org": 77,
-    "Ukrainian-language IPTV-org": 4,
-    "RU-language IPTV-org": 307,
-    "IE IPTV-org": 37,
-    "UK IPTV-org": 118,
-    "UA Free-TV": 22,
-    "RU Free-TV": 10,
-    "Provider": 487,
-    "Kino Plus": 259,
-    "UA IPTV-org-UA": 222,
-    "Kids": 4,
-    "Free-TV worldwide": 1015,
+    "UA IPTV-org": 75,
+    "Ukrainian-language IPTV-org": 3,
+    "RU-language IPTV-org": 256,
+    "IE IPTV-org": 36,
+    "UK IPTV-org": 125,
+    "UA Free-TV": 18,
+    "RU Free-TV": 11,
+    "Provider": 403,
+    "Kino Plus": 20,
+    "UA IPTV-org-UA": 137,
+    "Kids": 17,
+    "Free-TV worldwide": 1033,
     "IE Oireachtas official": 1,
-    "IPTV-org world verified": 317,
-    "Verified candidate cache": 463
+    "IPTV-org world verified": 320,
+    "Verified candidate cache": 871
   },
   "sources": {
     "UA IPTV-org": {
       "fetched": true,
-      "extinf": 221,
-      "unique_added": 220
+      "extinf": 157,
+      "unique_added": 155
     },
     "Ukrainian-language IPTV-org": {
       "fetched": true,
-      "extinf": 195,
-      "unique_added": 8
+      "extinf": 139,
+      "unique_added": 7
     },
     "RU-language IPTV-org": {
       "fetched": true,
-      "extinf": 667,
-      "unique_added": 614
+      "extinf": 593,
+      "unique_added": 554
     },
     "IE IPTV-org": {
       "fetched": true,
-      "extinf": 55,
-      "unique_added": 53
+      "extinf": 52,
+      "unique_added": 52
     },
     "UK IPTV-org": {
       "fetched": true,
-      "extinf": 276,
-      "unique_added": 235
+      "extinf": 269,
+      "unique_added": 229
     },
     "UA Free-TV": {
       "fetched": true,
       "extinf": 47,
-      "unique_added": 29
+      "unique_added": 36
     },
     "RU Free-TV": {
       "fetched": true,
@@ -74,23 +74,23 @@
     },
     "Provider": {
       "fetched": true,
-      "extinf": 1272,
-      "unique_added": 937
+      "extinf": 1519,
+      "unique_added": 1151
     },
     "Kino Plus": {
       "fetched": true,
-      "extinf": 842,
-      "unique_added": 303
+      "extinf": 848,
+      "unique_added": 61
     },
     "UA IPTV-org-UA": {
       "fetched": true,
-      "extinf": 581,
-      "unique_added": 439
+      "extinf": 465,
+      "unique_added": 356
     },
     "Kids": {
       "fetched": true,
-      "extinf": 31,
-      "unique_added": 18
+      "extinf": 119,
+      "unique_added": 106
     },
     "PeersTV (moved)": {
       "fetched": true,
@@ -99,12 +99,12 @@
     },
     "Kherson webcam": {
       "fetched": false,
-      "error": "<urlopen error [Errno 61] Connection refused>"
+      "error": "HTTP Error 401: Unauthorized"
     },
     "Free-TV worldwide": {
       "fetched": true,
       "extinf": 2190,
-      "unique_added": 2031
+      "unique_added": 2035
     },
     "IPTV-org world verified": {
       "fetched": true,
@@ -113,20 +113,20 @@
     },
     "Verified candidate cache": {
       "fetched": true,
-      "extinf": 5014,
-      "unique_added": 1488
+      "extinf": 5087,
+      "unique_added": 2047
     }
   },
-  "seconds": 782,
-  "candidate_cache_size": 5087,
+  "seconds": 1897,
+  "candidate_cache_size": 5189,
   "errors": [
     [
       "",
-      3363
+      3613
     ],
     [
-      "Command '['/opt/homebrew/bin/ffmpeg', '-hide_banner', '-nostdin', '-loglevel', 'error', '-rw_timeout",
-      91
+      "Command '['/usr/bin/ffmpeg', '-hide_banner', '-nostdin', '-loglevel', 'error', '-rw_timeout', '50000",
+      272
     ]
   ]
 }

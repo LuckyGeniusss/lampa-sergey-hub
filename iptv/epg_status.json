@@ -1,90 +1,90 @@
 {
-  "streams": 3343,
-  "assigned": 810,
-  "with_programme": 643,
+  "streams": 3326,
+  "assigned": 846,
+  "with_programme": 660,
   "methods": {
-    "exact": 60,
+    "exact": 66,
     "id": 201,
-    "ua_alias": 38,
-    "name": 448,
-    "movie_exact": 63
+    "ua_alias": 34,
+    "name": 470,
+    "movie_exact": 75
   },
   "groups": {
     "Ирландские каналы": {
       "mapped": 2
     },
     "Украинские каналы": {
-      "mapped": 69,
-      "unmatched": 78
+      "mapped": 64,
+      "unmatched": 68
     },
     "Русскоязычные каналы": {
-      "mapped": 128,
-      "unmatched": 258
+      "mapped": 122,
+      "unmatched": 188
     },
     "Фильмы": {
-      "unmatched": 921,
-      "mapped": 63
+      "unmatched": 907,
+      "mapped": 75
     },
     "Сериалы": {
-      "unmatched": 89
+      "unmatched": 93
     },
     "Детские": {
-      "mapped": 34,
-      "unmatched": 59
+      "unmatched": 61,
+      "mapped": 46
     },
     "Документальные": {
-      "unmatched": 54,
-      "mapped": 31
+      "unmatched": 55,
+      "mapped": 34
     },
     "Новости": {
-      "mapped": 25,
-      "unmatched": 69
+      "mapped": 23,
+      "unmatched": 68
     },
     "Спорт": {
       "mapped": 25,
-      "unmatched": 36
+      "unmatched": 35
     },
     "Музыка": {
-      "mapped": 17,
-      "unmatched": 41
+      "mapped": 21,
+      "unmatched": 43
     },
     "Развлечения": {
-      "unmatched": 22,
+      "unmatched": 24,
       "mapped": 15
     },
     "Иностранные каналы": {
-      "unmatched": 375,
-      "mapped": 88
+      "unmatched": 367,
+      "mapped": 83
     },
     "Другие": {
-      "unmatched": 531,
-      "mapped": 313
+      "unmatched": 571,
+      "mapped": 336
     }
   },
-  "programmes": 64303,
+  "programmes": 68211,
   "by_source": {
-    "lite": 23930,
-    "ua": 2376,
+    "lite": 26354,
+    "ua": 2167,
     "ie": 231,
     "uk": 1064,
-    "ru": 1639,
-    "gb": 5539,
-    "world": 1599,
-    "de": 1133,
+    "ru": 1380,
+    "gb": 6114,
+    "world": 1589,
+    "de": 868,
     "fr": 1015,
-    "pl": 3225,
-    "es": 971,
-    "it": 3286,
+    "pl": 4064,
+    "es": 474,
+    "it": 3498,
     "nl": 2786,
-    "programtv": 581,
+    "programtv": 755,
     "dearua": 326,
-    "dearru": 183,
-    "dearus": 4717,
+    "dearru": 281,
+    "dearus": 4869,
     "sharecz": 1393,
     "sharetr": 375,
     "sharero": 858,
     "sharept": 146,
-    "bcu": 6930
+    "bcu": 7604
   },
-  "epg_gzip_bytes": 5877233
+  "epg_gzip_bytes": 6327126
 }
