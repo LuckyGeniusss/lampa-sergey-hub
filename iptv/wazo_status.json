@@ -1,40 +1,40 @@
 {
-  "date_utc": "2026-12-12T20:11:31Z",
+  "date_utc": "2026-12-13T06:32:24Z",
   "checked": 7211,
-  "working": 3326,
+  "working": 3476,
   "groups": {
-    "Украинские каналы": 132,
-    "Русскоязычные каналы": 310,
-    "Фильмы": 982,
-    "Детские": 107,
-    "Сериалы": 93,
-    "Музыка": 64,
-    "Другие": 907,
-    "Развлечения": 39,
-    "Спорт": 60,
-    "Новости": 91,
-    "Документальные": 89,
+    "Украинские каналы": 138,
+    "Детские": 132,
+    "Русскоязычные каналы": 369,
+    "Новости": 87,
+    "Музыка": 60,
+    "Сериалы": 82,
+    "Другие": 828,
+    "Развлечения": 34,
+    "Спорт": 55,
+    "Документальные": 87,
+    "Фильмы": 1149,
     "Ирландские каналы": 2,
-    "Иностранные каналы": 450
+    "Иностранные каналы": 453
   },
   "ireland_verified": 2,
   "unified_playlist": "iptv/wazo_tv.m3u",
   "by_source": {
-    "UA IPTV-org": 75,
+    "UA IPTV-org": 73,
     "Ukrainian-language IPTV-org": 3,
-    "RU-language IPTV-org": 256,
-    "IE IPTV-org": 36,
-    "UK IPTV-org": 125,
-    "UA Free-TV": 18,
-    "RU Free-TV": 11,
-    "Provider": 403,
+    "RU-language IPTV-org": 291,
+    "IE IPTV-org": 35,
+    "UK IPTV-org": 111,
+    "UA Free-TV": 19,
+    "RU Free-TV": 10,
+    "Provider": 591,
     "Kino Plus": 20,
-    "UA IPTV-org-UA": 137,
-    "Kids": 17,
-    "Free-TV worldwide": 1033,
+    "UA IPTV-org-UA": 120,
+    "Kids": 46,
+    "Free-TV worldwide": 997,
     "IE Oireachtas official": 1,
-    "IPTV-org world verified": 320,
-    "Verified candidate cache": 871
+    "IPTV-org world verified": 309,
+    "Verified candidate cache": 850
   },
   "sources": {
     "UA IPTV-org": {
@@ -49,8 +49,8 @@
     },
     "RU-language IPTV-org": {
       "fetched": true,
-      "extinf": 593,
-      "unique_added": 554
+      "extinf": 591,
+      "unique_added": 552
     },
     "IE IPTV-org": {
       "fetched": true,
@@ -85,7 +85,7 @@
     "UA IPTV-org-UA": {
       "fetched": true,
       "extinf": 465,
-      "unique_added": 356
+      "unique_added": 355
     },
     "Kids": {
       "fetched": true,
@@ -113,20 +113,20 @@
     },
     "Verified candidate cache": {
       "fetched": true,
-      "extinf": 5087,
-      "unique_added": 2047
+      "extinf": 5189,
+      "unique_added": 2050
     }
   },
-  "seconds": 1897,
-  "candidate_cache_size": 5189,
+  "seconds": 1031,
+  "candidate_cache_size": 5364,
   "errors": [
     [
       "",
-      3613
+      3584
     ],
     [
-      "Command '['/usr/bin/ffmpeg', '-hide_banner', '-nostdin', '-loglevel', 'error', '-rw_timeout', '50000",
-      272
+      "Command '['/opt/homebrew/bin/ffmpeg', '-hide_banner', '-nostdin', '-loglevel', 'error', '-rw_timeout",
+      151
     ]
   ]
 }
