@@ -4957,7 +4957,7 @@ https://57068da1deb21.streamlock.net/primatvnapoli/primatvnapoli/playlist.m3u8
 https://msh0203.stream.seeweb.it/live/flv:stream2.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="wz_aa270ad373f5928274" tvg-original="ProTV.ro" tvg-name="Pro TV" tvg-logo="https://i.imgur.com/aKAfKtW.png" tvg-chno="6" tvg-country="RO" group-title="Иностранные каналы",Pro TV
 https://cmero-ott-live.ssl.cdn.cra.cz/channels/cme-ro-voyo-news/playlist.m3u8?offsetSeconds=0&url=0
-#EXTINF:-1 tvg-id="wz_80e8f10ef24e5a0a71" tvg-original="QazaqstanInternational.kz" tvg-name="Qazaqstan" tvg-logo="" tvg-chno="2" tvg-country="KZ" group-title="Иностранные каналы",Qazaqstan
+#EXTINF:-1 tvg-id="wz_dd7e0d8f839e44e72f" tvg-original="QazaqstanInternational.kz" tvg-name="Qazaqstan" tvg-logo="" tvg-chno="2" tvg-country="KZ" group-title="Иностранные каналы",Qazaqstan
 https://qazaqstantv-stream.qazcdn.com/international/international/playlist.m3u8
 #EXTINF:-1 tvg-name="Quarto Canale Flegreo" tvg-logo="https://i.imgur.com/8RKY3Du.png" tvg-country="IT" group-title="Иностранные каналы",Quarto Canale Flegreo
 http://live.mariatvcdn.com/dialogos/171e41deedf405f10c7dd6311387fb43.sdp/playlist.m3u8
