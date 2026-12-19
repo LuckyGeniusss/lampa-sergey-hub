@@ -1,40 +1,41 @@
 {
-  "date_utc": "2026-12-13T06:32:24Z",
-  "checked": 7211,
-  "working": 3476,
+  "date_utc": "2026-12-19T10:43:03Z",
+  "checked": 8414,
+  "working": 3474,
   "groups": {
-    "Украинские каналы": 138,
-    "Детские": 132,
-    "Русскоязычные каналы": 369,
+    "Украинские каналы": 149,
+    "Русскоязычные каналы": 353,
+    "Детские": 139,
+    "Сериалы": 93,
+    "Музыка": 107,
+    "Развлечения": 48,
+    "Другие": 990,
     "Новости": 87,
-    "Музыка": 60,
-    "Сериалы": 82,
-    "Другие": 828,
-    "Развлечения": 34,
-    "Спорт": 55,
-    "Документальные": 87,
-    "Фильмы": 1149,
+    "Спорт": 101,
+    "Документальные": 109,
+    "Фильмы": 888,
     "Ирландские каналы": 2,
-    "Иностранные каналы": 453
+    "Иностранные каналы": 408
   },
   "ireland_verified": 2,
   "unified_playlist": "iptv/wazo_tv.m3u",
   "by_source": {
-    "UA IPTV-org": 73,
-    "Ukrainian-language IPTV-org": 3,
-    "RU-language IPTV-org": 291,
-    "IE IPTV-org": 35,
-    "UK IPTV-org": 111,
+    "UA IPTV-org": 77,
+    "Ukrainian-language IPTV-org": 4,
+    "RU-language IPTV-org": 250,
+    "IE IPTV-org": 42,
+    "UK IPTV-org": 130,
     "UA Free-TV": 19,
     "RU Free-TV": 10,
-    "Provider": 591,
-    "Kino Plus": 20,
-    "UA IPTV-org-UA": 120,
-    "Kids": 46,
-    "Free-TV worldwide": 997,
+    "Provider": 367,
+    "Kino Plus": 36,
+    "UA IPTV-org-UA": 145,
+    "Kids": 43,
+    "PeersTV (moved)": 259,
+    "Free-TV worldwide": 905,
     "IE Oireachtas official": 1,
-    "IPTV-org world verified": 309,
-    "Verified candidate cache": 850
+    "IPTV-org world verified": 312,
+    "Verified candidate cache": 874
   },
   "sources": {
     "UA IPTV-org": {
@@ -44,23 +45,23 @@
     },
     "Ukrainian-language IPTV-org": {
       "fetched": true,
-      "extinf": 139,
-      "unique_added": 7
+      "extinf": 140,
+      "unique_added": 8
     },
     "RU-language IPTV-org": {
       "fetched": true,
-      "extinf": 591,
-      "unique_added": 552
+      "extinf": 595,
+      "unique_added": 555
     },
     "IE IPTV-org": {
       "fetched": true,
-      "extinf": 52,
-      "unique_added": 52
+      "extinf": 55,
+      "unique_added": 55
     },
     "UK IPTV-org": {
       "fetched": true,
-      "extinf": 269,
-      "unique_added": 229
+      "extinf": 277,
+      "unique_added": 233
     },
     "UA Free-TV": {
       "fetched": true,
@@ -74,28 +75,28 @@
     },
     "Provider": {
       "fetched": true,
-      "extinf": 1519,
-      "unique_added": 1151
+      "extinf": 1538,
+      "unique_added": 1169
     },
     "Kino Plus": {
       "fetched": true,
-      "extinf": 848,
-      "unique_added": 61
+      "extinf": 861,
+      "unique_added": 73
     },
     "UA IPTV-org-UA": {
       "fetched": true,
-      "extinf": 465,
-      "unique_added": 355
+      "extinf": 466,
+      "unique_added": 343
     },
     "Kids": {
       "fetched": true,
-      "extinf": 119,
+      "extinf": 122,
       "unique_added": 106
     },
     "PeersTV (moved)": {
       "fetched": true,
-      "extinf": 1,
-      "unique_added": 0
+      "extinf": 2508,
+      "unique_added": 669
     },
     "Kherson webcam": {
       "fetched": false,
@@ -104,29 +105,29 @@
     "Free-TV worldwide": {
       "fetched": true,
       "extinf": 2190,
-      "unique_added": 2035
+      "unique_added": 2033
     },
     "IPTV-org world verified": {
       "fetched": true,
       "extinf": 386,
-      "unique_added": 370
+      "unique_added": 366
     },
     "Verified candidate cache": {
       "fetched": true,
-      "extinf": 5189,
-      "unique_added": 2050
+      "extinf": 5364,
+      "unique_added": 2561
     }
   },
-  "seconds": 1031,
-  "candidate_cache_size": 5364,
+  "seconds": 2403,
+  "candidate_cache_size": 5854,
   "errors": [
     [
       "",
-      3584
+      4547
     ],
     [
-      "Command '['/opt/homebrew/bin/ffmpeg', '-hide_banner', '-nostdin', '-loglevel', 'error', '-rw_timeout",
-      151
+      "Command '['/usr/bin/ffmpeg', '-hide_banner', '-nostdin', '-loglevel', 'error', '-rw_timeout', '50000",
+      393
     ]
   ]
 }
