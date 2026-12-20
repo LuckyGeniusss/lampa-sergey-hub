@@ -1,41 +1,41 @@
 {
-  "date_utc": "2026-12-19T10:43:03Z",
-  "checked": 8414,
-  "working": 3474,
+  "date_utc": "2026-12-20T06:32:45Z",
+  "checked": 8425,
+  "working": 3522,
   "groups": {
-    "Украинские каналы": 149,
-    "Русскоязычные каналы": 353,
-    "Детские": 139,
-    "Сериалы": 93,
-    "Музыка": 107,
+    "Украинские каналы": 127,
+    "Русскоязычные каналы": 328,
+    "Детские": 127,
+    "Новости": 90,
+    "Музыка": 104,
+    "Сериалы": 86,
     "Развлечения": 48,
-    "Другие": 990,
-    "Новости": 87,
-    "Спорт": 101,
-    "Документальные": 109,
-    "Фильмы": 888,
+    "Другие": 957,
+    "Спорт": 98,
+    "Документальные": 119,
+    "Фильмы": 986,
     "Ирландские каналы": 2,
-    "Иностранные каналы": 408
+    "Иностранные каналы": 450
   },
   "ireland_verified": 2,
   "unified_playlist": "iptv/wazo_tv.m3u",
   "by_source": {
-    "UA IPTV-org": 77,
+    "UA IPTV-org": 65,
     "Ukrainian-language IPTV-org": 4,
-    "RU-language IPTV-org": 250,
-    "IE IPTV-org": 42,
-    "UK IPTV-org": 130,
-    "UA Free-TV": 19,
+    "RU-language IPTV-org": 249,
+    "IE IPTV-org": 41,
+    "UK IPTV-org": 126,
+    "UA Free-TV": 17,
     "RU Free-TV": 10,
-    "Provider": 367,
-    "Kino Plus": 36,
-    "UA IPTV-org-UA": 145,
-    "Kids": 43,
-    "PeersTV (moved)": 259,
-    "Free-TV worldwide": 905,
+    "Provider": 433,
+    "Kino Plus": 23,
+    "UA IPTV-org-UA": 109,
+    "Kids": 35,
+    "PeersTV (moved)": 267,
+    "Free-TV worldwide": 949,
     "IE Oireachtas official": 1,
-    "IPTV-org world verified": 312,
-    "Verified candidate cache": 874
+    "IPTV-org world verified": 309,
+    "Verified candidate cache": 884
   },
   "sources": {
     "UA IPTV-org": {
@@ -50,8 +50,8 @@
     },
     "RU-language IPTV-org": {
       "fetched": true,
-      "extinf": 595,
-      "unique_added": 555
+      "extinf": 594,
+      "unique_added": 554
     },
     "IE IPTV-org": {
       "fetched": true,
@@ -60,8 +60,8 @@
     },
     "UK IPTV-org": {
       "fetched": true,
-      "extinf": 277,
-      "unique_added": 233
+      "extinf": 272,
+      "unique_added": 228
     },
     "UA Free-TV": {
       "fetched": true,
@@ -80,7 +80,7 @@
     },
     "Kino Plus": {
       "fetched": true,
-      "extinf": 861,
+      "extinf": 890,
       "unique_added": 73
     },
     "UA IPTV-org-UA": {
@@ -95,8 +95,8 @@
     },
     "PeersTV (moved)": {
       "fetched": true,
-      "extinf": 2508,
-      "unique_added": 669
+      "extinf": 2456,
+      "unique_added": 667
     },
     "Kherson webcam": {
       "fetched": false,
@@ -104,8 +104,8 @@
     },
     "Free-TV worldwide": {
       "fetched": true,
-      "extinf": 2190,
-      "unique_added": 2033
+      "extinf": 2202,
+      "unique_added": 2046
     },
     "IPTV-org world verified": {
       "fetched": true,
@@ -114,20 +114,20 @@
     },
     "Verified candidate cache": {
       "fetched": true,
-      "extinf": 5364,
-      "unique_added": 2561
+      "extinf": 5854,
+      "unique_added": 2567
     }
   },
-  "seconds": 2403,
-  "candidate_cache_size": 5854,
+  "seconds": 1052,
+  "candidate_cache_size": 6037,
   "errors": [
     [
       "",
-      4547
+      4755
     ],
     [
-      "Command '['/usr/bin/ffmpeg', '-hide_banner', '-nostdin', '-loglevel', 'error', '-rw_timeout', '50000",
-      393
+      "Command '['/opt/homebrew/bin/ffmpeg', '-hide_banner', '-nostdin', '-loglevel', 'error', '-rw_timeout",
+      148
     ]
   ]
 }
