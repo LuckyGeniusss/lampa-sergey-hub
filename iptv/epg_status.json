@@ -1,12 +1,12 @@
 {
   "streams": 3522,
-  "assigned": 897,
-  "with_programme": 715,
+  "assigned": 898,
+  "with_programme": 716,
   "methods": {
     "exact": 87,
-    "id": 202,
+    "id": 200,
     "ua_alias": 35,
-    "name": 512,
+    "name": 515,
     "movie_exact": 61
   },
   "groups": {
@@ -57,19 +57,19 @@
       "mapped": 80
     },
     "Другие": {
-      "unmatched": 623,
-      "mapped": 334
+      "unmatched": 622,
+      "mapped": 335
     }
   },
-  "programmes": 72042,
+  "programmes": 57499,
   "by_source": {
-    "lite": 30800,
+    "lite": 15566,
     "ua": 1494,
     "ie": 224,
     "uk": 827,
-    "ru": 1615,
-    "gb": 6943,
-    "world": 1922,
+    "ru": 1642,
+    "gb": 7665,
+    "world": 2001,
     "de": 818,
     "fr": 1024,
     "pl": 2551,
@@ -84,7 +84,7 @@
     "sharetr": 358,
     "sharero": 924,
     "sharept": 154,
-    "bcu": 8000
+    "bcu": 7863
   },
-  "epg_gzip_bytes": 7427350
+  "epg_gzip_bytes": 6568510
 }
