@@ -102,7 +102,7 @@ https://cdn10.live-tv.cloud/izod/izod-abr-lq/playlist.m3u8
 https://cdn15.live-tv.cloud/ua_infinitas_tv/k2-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="wz_6be0bc45b8ab0e3fe0" group-title="Украинские каналы",Kinosweet HD
 http://194.213.121.1:4321/udp/228.0.1.22:1234
-#EXTINF:-1 tvg-id="wz_28fbdc5c1534a39970" group-title="Украинские каналы",KINOWOOD* HD
+#EXTINF:-1 tvg-id="wz_b221201c70afc6ecf6" group-title="Украинские каналы",KINOWOOD* HD
 http://194.213.121.1:4321/udp/228.0.1.21:1234
 #EXTINF:-1 tvg-id="wz_8fffb6e63f8b2e835e" tvg-original="KusKus.ua@SD" tvg-logo="https://i.imgur.com/4a4qX0P.png" group-title="Украинские каналы",Kus-Kus
 https://dash2.antik.sk/live/test_kuskus_tv_atktv/playlist.m3u8
@@ -150,7 +150,7 @@ http://777905.live.tvstitch.com/playlist.m3u8?master=568&source=aHR0cDovLzE3Ni4x
 #EXTVLCOPT:http-referrer=http://live.tvstitch.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
 http://777905.live.tvstitch.com/playlist.m3u8?master=102&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDgvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA1OTk5NDcmc3Q9N3ROblpCZy02WTBka1RuekRIZjU0QQ==
-#EXTINF:-1 tvg-id="wz_f728832cc1fb8d31da" tvg-original="ViasatSerial.ua@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7d/Viasat_Serial.svg" http-referrer="http://live.tvstitch.com/" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36" group-title="Украинские каналы",like Gecko) Chrome/152.0.0.0 Safari/537.36" group-title="Movies;Series",Viasat Serial
+#EXTINF:-1 tvg-id="wz_579028a24c7b0c4119" tvg-original="ViasatSerial.ua@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7d/Viasat_Serial.svg" http-referrer="http://live.tvstitch.com/" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36" group-title="Украинские каналы",like Gecko) Chrome/152.0.0.0 Safari/537.36" group-title="Movies;Series",Viasat Serial
 #EXTVLCOPT:http-referrer=http://live.tvstitch.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
 http://777905.live.tvstitch.com/playlist.m3u8?master=599&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDUvdHJhY2tzLXYyYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA2MDExNzAmc3Q9VS12czVHQmhOdF9WQXJ4bHVYVzR2dw==
@@ -245,17 +245,17 @@ https://stream.ntktv.ua/s/ntk/ntk.m3u8?cur=tva.org.ua&key=3i277
 http://91.226.35.134:8081/PK
 #EXTINF:-1 group-title="Украинские каналы",Перший міський Кривий Ріг
 https://cdn1.live-tv.cloud/1tvkr/1tvkr-abr-lq/playlist.m3u8
-#EXTINF:-1 tvg-id="wz_0bf2a5678e657f497b" group-title="Украинские каналы",Рада
+#EXTINF:-1 tvg-id="wz_820a2356474ed13025" group-title="Украинские каналы",Рада
 https://api-tv.ipnet.ua/api/v1/manifest/1312714970.m3u8
-#EXTINF:-1 tvg-id="wz_0bf2a5678e657f497b" group-title="Украинские каналы",Рада HD (UA)
+#EXTINF:-1 tvg-id="wz_820a2356474ed13025" group-title="Украинские каналы",Рада HD (UA)
 http://portal.ott.pink/C5UK_RadaHD/index.m3u8?token=B0B73593320445A22451378DF37B3E76
 #EXTINF:-1 tvg-id="wz_f5e939f8c0509efabc" tvg-original="SuspilneKropyvnytskyi.ua" tvg-name="Суспільне Kropyvnytskyi" tvg-logo="https://i.imgur.com/zzYJr87.png" tvg-chno="8" tvg-country="UA" group-title="Украинские каналы",Суспільне Kropyvnytskyi
 http://cdnua05.hls.tv/650/hls/f62d71219200da4130d13b21d23fb23c/4788/stream.m3u8
-#EXTINF:-1 tvg-id="wz_a565a92292b687daee" tvg-original="SuspilneDnipro.ua" tvg-name="Суспільне Дніпро" tvg-logo="https://i.imgur.com/nMHd9FK.png" tvg-chno="2" tvg-country="UA" group-title="Украинские каналы",Суспільне Дніпро
+#EXTINF:-1 tvg-id="wz_0551d5d2575f3b73d4" tvg-original="SuspilneDnipro.ua" tvg-name="Суспільне Дніпро" tvg-logo="https://i.imgur.com/nMHd9FK.png" tvg-chno="2" tvg-country="UA" group-title="Украинские каналы",Суспільне Дніпро
 http://cdnua05.hls.tv/648/hls/f62d71219200da4130d13b21d23fb23c/4786/stream.m3u8
-#EXTINF:-1 tvg-id="wz_a5100936f733dc3af9" tvg-original="SuspilneZhytomyr.ua" tvg-name="Суспільне Житомир" tvg-logo="https://i.imgur.com/lCv1Xaq.png" tvg-chno="3" tvg-country="UA" group-title="Украинские каналы",Суспільне Житомир Ⓢ
+#EXTINF:-1 tvg-id="wz_9ab92e725efc13475e" tvg-original="SuspilneZhytomyr.ua" tvg-name="Суспільне Житомир" tvg-logo="https://i.imgur.com/lCv1Xaq.png" tvg-chno="3" tvg-country="UA" group-title="Украинские каналы",Суспільне Житомир Ⓢ
 http://cdnua05.hls.tv/647/hls/f62d71219200da4130d13b21d23fb23c/4787/stream.m3u8
-#EXTINF:-1 tvg-id="wz_9230541b35845e6514" tvg-original="33761" tvg-rec="0" catchup-days="0" tvg-logo="http://epg.propg.net/img/channel_icons/33761.png" group-title="Украинские каналы",Суспільне Київ
+#EXTINF:-1 tvg-id="wz_dec34757de46f22e2e" tvg-original="33761" tvg-rec="0" catchup-days="0" tvg-logo="http://epg.propg.net/img/channel_icons/33761.png" group-title="Украинские каналы",Суспільне Київ
 http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/33761/hlsx/pl.m3u8
 #EXTINF:-1 tvg-id="wz_9230541b35845e6514" tvg-name="Суспільне Київ HD" group-title="Украинские каналы",Суспільне Київ HD
 http://s2.00x00.es/10615/index.m3u8?token=0C0BB8C458E3
@@ -263,25 +263,25 @@ http://s2.00x00.es/10615/index.m3u8?token=0C0BB8C458E3
 http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/38016/hlsx/pl.m3u8
 #EXTINF:-1 tvg-id="wz_12134a63cf51f3c36e" tvg-name="Суспільне Культура HD" group-title="Украинские каналы",Суспільне Культура HD
 http://s2.00x00.es/20937/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-id="wz_6e2800e2df7b5083ff" tvg-original="SuspilneOdesa.ua" tvg-name="Суспільне Одеса" tvg-logo="https://i.imgur.com/giTdUK9.png" tvg-chno="4" tvg-country="UA" group-title="Украинские каналы",Суспільне Одеса Ⓢ
+#EXTINF:-1 tvg-id="wz_c982707197204cd398" tvg-original="SuspilneOdesa.ua" tvg-name="Суспільне Одеса" tvg-logo="https://i.imgur.com/giTdUK9.png" tvg-chno="4" tvg-country="UA" group-title="Украинские каналы",Суспільне Одеса Ⓢ
 http://cdnua05.hls.tv/653/hls/f62d71219200da4130d13b21d23fb23c/4833/stream.m3u8
 #EXTINF:-1 group-title="Украинские каналы",Суспільне Перший (T2) (UA)
 http://portal.ott.pink/C5UK_SyspilnePershiyT2/index.m3u8?token=B0B73593320445A22451378DF37B3E76
-#EXTINF:-1 tvg-id="wz_c0939b12e7a50caa4f" tvg-original="52093" tvg-rec="0" catchup-days="0" tvg-logo="http://epg.propg.net/img/channel_icons/52093.png" group-title="Украинские каналы",Суспільне Спорт
+#EXTINF:-1 tvg-id="wz_b0a77ccf30b67a1594" tvg-original="52093" tvg-rec="0" catchup-days="0" tvg-logo="http://epg.propg.net/img/channel_icons/52093.png" group-title="Украинские каналы",Суспільне Спорт
 http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/52093/hlsx/pl.m3u8
 #EXTINF:-1 tvg-id="Суспільне Спорт HD UA"  tvg-logo="https://icon.uspeh.my/icon/%D0%A1%D1%83%D1%81%D0%BF%D1%96%D0%BB%D1%8C%D0%BD%D0%B5%20%D0%A1%D0%BF%D0%BE%D1%80%D1%82%20HD.png" catchup-days="0" group-title="Украинские каналы",Суспільне Спорт HD UA
 https://live.uspeh.my/8828/video.m3u8?token=JNbLLwxquHVfzGHP
-#EXTINF:-1 tvg-id="wz_d9b5ed52aa32dccb2f" group-title="Украинские каналы",СУСПІЛЬНЕ СУМИ HD
+#EXTINF:-1 tvg-id="wz_0737419a394de59fef" group-title="Украинские каналы",СУСПІЛЬНЕ СУМИ HD
 http://194.213.121.1:4321/udp/228.0.4.116:1234
-#EXTINF:-1 tvg-id="wz_d9b5ed52aa32dccb2f" tvg-original="SuspilneSumy.ua" tvg-name="Суспільне Суми" tvg-logo="https://i.imgur.com/U5GQiUz.png" tvg-chno="5" tvg-country="UA" group-title="Украинские каналы",Суспільне Суми Ⓢ
+#EXTINF:-1 tvg-id="wz_0737419a394de59fef" tvg-original="SuspilneSumy.ua" tvg-name="Суспільне Суми" tvg-logo="https://i.imgur.com/U5GQiUz.png" tvg-chno="5" tvg-country="UA" group-title="Украинские каналы",Суспільне Суми Ⓢ
 http://cdnua05.hls.tv/630/hls/f62d71219200da4130d13b21d23fb23c/4798/stream.m3u8
-#EXTINF:-1 tvg-id="wz_05fcb8b948cd2672b5" tvg-original="SuspilneTernopil.ua" tvg-name="Суспільне Тернопіль" tvg-logo="https://i.imgur.com/rxXyCY7.png" tvg-chno="11" tvg-country="UA" group-title="Украинские каналы",Суспільне Тернопіль
+#EXTINF:-1 tvg-id="wz_4a423df4ba2676b43c" tvg-original="SuspilneTernopil.ua" tvg-name="Суспільне Тернопіль" tvg-logo="https://i.imgur.com/rxXyCY7.png" tvg-chno="11" tvg-country="UA" group-title="Украинские каналы",Суспільне Тернопіль
 http://cdnua05.hls.tv/647/hls/f62d71219200da4130d13b21d23fb23c/4789/stream.m3u8
-#EXTINF:-1 tvg-id="wz_980f3aa70a42eed358" tvg-original="SuspilneKhmelnytskyi.ua" tvg-name="Суспільне Хмельницький" tvg-logo="https://i.imgur.com/uoTcTbU.png" tvg-chno="6" tvg-country="UA" group-title="Украинские каналы",Суспільне Хмельницький Ⓢ
+#EXTINF:-1 tvg-id="wz_dc90478d55b4b1ddd0" tvg-original="SuspilneKhmelnytskyi.ua" tvg-name="Суспільне Хмельницький" tvg-logo="https://i.imgur.com/uoTcTbU.png" tvg-chno="6" tvg-country="UA" group-title="Украинские каналы",Суспільне Хмельницький Ⓢ
 http://cdnua05.hls.tv/632/hls/f62d71219200da4130d13b21d23fb23c/4800/stream.m3u8
-#EXTINF:-1 tvg-id="wz_9ce698570e69ef18b1" tvg-original="SuspilneChernivtsi.ua" tvg-name="Суспільне Чернівці" tvg-logo="https://i.imgur.com/mzYRGp2.png" tvg-chno="7" tvg-country="UA" group-title="Украинские каналы",Суспільне Чернівці Ⓢ
+#EXTINF:-1 tvg-id="wz_1c2354e831e8b622ed" tvg-original="SuspilneChernivtsi.ua" tvg-name="Суспільне Чернівці" tvg-logo="https://i.imgur.com/mzYRGp2.png" tvg-chno="7" tvg-country="UA" group-title="Украинские каналы",Суспільне Чернівці Ⓢ
 http://cdnua05.hls.tv/643/hls/f62d71219200da4130d13b21d23fb23c/4790/stream.m3u8
-#EXTINF:-1 tvg-id="wz_8d09821b79cf169803" tvg-original="SuspilneChernihiv.ua" tvg-name="Суспільне Чернігів" tvg-logo="https://i.imgur.com/WBChVXj.png" tvg-chno="12" tvg-country="UA" group-title="Украинские каналы",Суспільне Чернігів
+#EXTINF:-1 tvg-id="wz_7b3b9108003bef58aa" tvg-original="SuspilneChernihiv.ua" tvg-name="Суспільне Чернігів" tvg-logo="https://i.imgur.com/WBChVXj.png" tvg-chno="12" tvg-country="UA" group-title="Украинские каналы",Суспільне Чернігів
 http://cdnua05.hls.tv/645/hls/f62d71219200da4130d13b21d23fb23c/4791/stream.m3u8
 #EXTINF:-1 group-title="Украинские каналы",ТВА tva*in-ua
 http://rtsp.cdn.ua/tva.ua_live/_definst_/livestream/playlist.m3u8
@@ -589,7 +589,7 @@ https://live-gtrk.smotrim.ru/vgtrk/nigniynovgorod/nigniynovgorod24-hd/index.m3u8
 https://rt-nw-novg-htlive.cdn.ngenix.net/hls/CH_R02_NOVGORODTV/variant.m3u8
 #EXTINF:-1 tvg-id="NovorossiyaTV.ru@SD" tvg-logo="https://i.imgur.com/ijmf0bV.png" group-title="Русскоязычные каналы",Novorossiya TV (1080p) [Geo-blocked]
 http://31.131.139.253:9002/novoros/index.m3u8
-#EXTINF:-1 tvg-id="wz_ffb31d063c0b7044b6" tvg-original="NST.ru@SD" tvg-logo="https://i.imgur.com/uv2yxa5.png" group-title="Русскоязычные каналы",NST (576p)
+#EXTINF:-1 tvg-id="wz_0a1571957c85dc922c" tvg-original="NST.ru@SD" tvg-logo="https://i.imgur.com/uv2yxa5.png" group-title="Русскоязычные каналы",NST (576p)
 https://vod.tuva.ru/nst/index.m3u8
 #EXTINF:-1 tvg-id="NTK21.ru@HD" tvg-logo="https://i.imgur.com/W9s1flH.png" http-user-agent="WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer" group-title="Русскоязычные каналы",NTK 21 [Geo-blocked]
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
@@ -3504,7 +3504,7 @@ http://213.91.179.28:8000/play/a0cu
 #EXTINF:-1 tvg-id="wz_86743cbf84b603d023" tvg-original="NationalGeographicWild.hu@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Документальные",National Geographic Wild (Hungary)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/ngw_hun/index.m3u8
-#EXTINF:-1 tvg-id="wz_d268eb52a4946f5b90" tvg-original="National Geographic Wild HD"  tvg-logo="https://icon.uspeh.my/icon/Nat%20Geo%20Wild%20HD%20RO.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8188/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP" timeshift="7" group-title="Документальные",National Geographic Wild HD
+#EXTINF:-1 tvg-id="wz_86743cbf84b603d023" tvg-original="National Geographic Wild HD"  tvg-logo="https://icon.uspeh.my/icon/Nat%20Geo%20Wild%20HD%20RO.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8188/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP" timeshift="7" group-title="Документальные",National Geographic Wild HD
 https://live.uspeh.my/8188/video.m3u8?token=JNbLLwxquHVfzGHP
 #EXTINF:-1 tvg-id="wz_a57fd23e1a4674c9aa" tvg-original="NatureTime.ca@SD" tvg-logo="https://i.imgur.com/72JmyjM.png" group-title="Документальные",NatureTime (1080p)
 https://bamusa-naturetime-emea-eng-rakuten.amagi.tv/playlist.m3u8
@@ -3616,11 +3616,11 @@ https://live.uspeh.my/9206/video.m3u8?token=JNbLLwxquHVfzGHP
 https://live.uspeh.my/9205/video.m3u8?token=JNbLLwxquHVfzGHP
 #EXTINF:-1 tvg-id="wz_f803434d130018faf0" tvg-original="Доктор"  tvg-logo="https://icon.uspeh.my/icon/%D0%94%D0%BE%D0%BA%D1%82%D0%BE%D1%80%20orig.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8214/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP" timeshift="14" group-title="Документальные",Доктор
 https://live.uspeh.my/8214/video.m3u8?token=JNbLLwxquHVfzGHP
-#EXTINF:-1 tvg-id="wz_631166f8fc668ad13a" tvg-original="Домашние животные"  tvg-logo="https://icon.uspeh.my/icon/%D0%94%D0%BE%D0%BC%D0%B0%D1%88%D0%BD%D0%B8%D0%B5%20%D0%96%D0%B8%D0%B2%D0%BE%D1%82%D0%BD%D1%8B%D0%B5%20orig.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8081/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP" timeshift="14" group-title="Документальные",Домашние животные
+#EXTINF:-1 tvg-id="wz_f19d1221c97a30d026" tvg-original="Домашние животные"  tvg-logo="https://icon.uspeh.my/icon/%D0%94%D0%BE%D0%BC%D0%B0%D1%88%D0%BD%D0%B8%D0%B5%20%D0%96%D0%B8%D0%B2%D0%BE%D1%82%D0%BD%D1%8B%D0%B5%20orig.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8081/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP" timeshift="14" group-title="Документальные",Домашние животные
 https://live.uspeh.my/8081/video.m3u8?token=JNbLLwxquHVfzGHP
 #EXTINF:-1 tvg-id="wz_86c629b1fb9a29f235" tvg-original="ЕДА"  tvg-logo="https://icon.uspeh.my/icon/%D0%95%D0%B4%D0%B0.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8140/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP" timeshift="14" group-title="Документальные",ЕДА
 https://live.uspeh.my/8140/video.m3u8?token=JNbLLwxquHVfzGHP
-#EXTINF:-1 tvg-id="wz_4de3e5af3eb90ce1c7" tvg-original="Здоровое ТВ"  tvg-logo="https://icon.uspeh.my/icon/%D0%97%D0%B4%D0%BE%D1%80%D0%BE%D0%B2%D0%BE%D0%B5%20%D0%A2%D0%92%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8127/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP" timeshift="7" group-title="Документальные",Здоровое ТВ
+#EXTINF:-1 tvg-id="wz_929f0a5e73c47bd2d0" tvg-original="Здоровое ТВ"  tvg-logo="https://icon.uspeh.my/icon/%D0%97%D0%B4%D0%BE%D1%80%D0%BE%D0%B2%D0%BE%D0%B5%20%D0%A2%D0%92%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8127/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP" timeshift="7" group-title="Документальные",Здоровое ТВ
 https://live.uspeh.my/8127/video.m3u8?token=JNbLLwxquHVfzGHP
 #EXTINF:-1 group-title="Документальные",Наука
 http://178.134.1.158:8081/nauka/index.m3u8
@@ -3922,7 +3922,7 @@ https://jmp2.uk/plu-68ac56363efb41cd979a8005.m3u8
 https://jmp2.uk/plu-639b4f75d3d35c0007d37b30.m3u8
 #EXTINF:-1 CUID="116" number="2" tvg-id="921" tvg-name="921" arc-timeshift="0" arc-time="0" catchup-days="0" tvg-logo="https://icon.uspeh-bil.ru/icon/QazSport%20HD.png" group-title="Спорт",QazSport HD KZ
 https://live.uspeh.my/8541/video.m3u8?token=JNbLLwxquHVfzGHP
-#EXTINF:-1 tvg-id="wz_5d77d2cc197cdec4e1" tvg-original="1329" CUID="116" number="2" tvg-name="1329" arc-timeshift="0" arc-time="0" catchup-days="0" tvg-logo="https://icon.uspeh-bil.ru/icon/QFootball%20HD%20KZ.png" group-title="Спорт",QFootball HD KZ
+#EXTINF:-1 tvg-id="wz_984488c0da019a8bf6" tvg-original="1329" CUID="116" number="2" tvg-name="1329" arc-timeshift="0" arc-time="0" catchup-days="0" tvg-logo="https://icon.uspeh-bil.ru/icon/QFootball%20HD%20KZ.png" group-title="Спорт",QFootball HD KZ
 https://live.uspeh.my/9317/video.m3u8?token=JNbLLwxquHVfzGHP
 #EXTINF:-1 group-title="Спорт",Real Madrid
 https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
