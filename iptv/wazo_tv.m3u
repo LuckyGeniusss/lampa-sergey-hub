@@ -3496,7 +3496,7 @@ http://213.91.179.28:8000/play/a0ct
 http://88.212.15.50/live/test_ngc/playlist.m3u8
 #EXTINF:-1 tvg-id="NationalGeographic.mx@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Документальные",National Geographic (Mexico) (1080p)
 http://138.121.15.230:9002/NAT-GEO/index.m3u8
-#EXTINF:-1 tvg-id="wz_ce1113117f51a47124" tvg-original="National Geographic HD"  tvg-logo="https://icon.uspeh.my/icon/[magenta]%20National%20Geographic.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8176/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP" timeshift="7" group-title="Документальные",National Geographic HD
+#EXTINF:-1 tvg-id="wz_17f4cbab9b0ba2a5e7" tvg-original="National Geographic HD"  tvg-logo="https://icon.uspeh.my/icon/[magenta]%20National%20Geographic.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8176/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP" timeshift="7" group-title="Документальные",National Geographic HD
 https://live.uspeh.my/8176/video.m3u8?token=JNbLLwxquHVfzGHP
 #EXTINF:-1 tvg-id="wz_86743cbf84b603d023" tvg-original="NationalGeographicWild.bg@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Документальные",National Geographic Wild (Bulgaria)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
@@ -3831,15 +3831,15 @@ https://live.uspeh.my/8421/video.m3u8?token=JNbLLwxquHVfzGHP
 https://live.uspeh.my/8422/video.m3u8?token=JNbLLwxquHVfzGHP
 #EXTINF:-1 tvg-id="wz_9a23a4c8924d218d71" tvg-original="860" CUID="116" number="2" tvg-name="860" arc-timeshift="24" arc-time="24" catchup="shift" catchup-days="1" tvg-logo="https://icon.uspeh-bil.ru/icon/BOX%20Be%20On%20Edge%20Live%203%20HD.png" group-title="Спорт",BOX Be On Edge Live 3 HD
 https://live.uspeh.my/8467/video.m3u8?token=JNbLLwxquHVfzGHP
-#EXTINF:-1 tvg-id="wz_edfe56ac9417b32bf6" tvg-original="852" CUID="116" number="2" tvg-name="852" arc-timeshift="24" arc-time="24" catchup="shift" catchup-days="1" tvg-logo="https://icon.uspeh-bil.ru/icon/BOX%20Sportcast%20Live%202%20HD.png" group-title="Спорт",BOX SportCast Live 2 HD
+#EXTINF:-1 tvg-id="wz_ee7d01716bd6e0f852" tvg-original="852" CUID="116" number="2" tvg-name="852" arc-timeshift="24" arc-time="24" catchup="shift" catchup-days="1" tvg-logo="https://icon.uspeh-bil.ru/icon/BOX%20Sportcast%20Live%202%20HD.png" group-title="Спорт",BOX SportCast Live 2 HD
 https://live.uspeh.my/8447/video.m3u8?token=JNbLLwxquHVfzGHP
-#EXTINF:-1 tvg-id="wz_e4ecf15fb503653f55" tvg-original="853" CUID="116" number="2" tvg-name="853" arc-timeshift="24" arc-time="24" catchup="shift" catchup-days="1" tvg-logo="https://icon.uspeh-bil.ru/icon/BOX%20Sportcast%20Live%203%20HD.png" group-title="Спорт",BOX SportCast Live 3 HD
+#EXTINF:-1 tvg-id="wz_f71447015afd65a38e" tvg-original="853" CUID="116" number="2" tvg-name="853" arc-timeshift="24" arc-time="24" catchup="shift" catchup-days="1" tvg-logo="https://icon.uspeh-bil.ru/icon/BOX%20Sportcast%20Live%203%20HD.png" group-title="Спорт",BOX SportCast Live 3 HD
 https://live.uspeh.my/8451/video.m3u8?token=JNbLLwxquHVfzGHP
-#EXTINF:-1 tvg-id="wz_f3d7bb051124f0cd01" tvg-original="854" CUID="116" number="2" tvg-name="854" arc-timeshift="24" arc-time="24" catchup="shift" catchup-days="1" tvg-logo="https://icon.uspeh-bil.ru/icon/BOX%20Sportcast%20Live%204%20HD.png" group-title="Спорт",BOX SportCast Live 4 HD
+#EXTINF:-1 tvg-id="wz_571c073e3580272240" tvg-original="854" CUID="116" number="2" tvg-name="854" arc-timeshift="24" arc-time="24" catchup="shift" catchup-days="1" tvg-logo="https://icon.uspeh-bil.ru/icon/BOX%20Sportcast%20Live%204%20HD.png" group-title="Спорт",BOX SportCast Live 4 HD
 https://live.uspeh.my/8459/video.m3u8?token=JNbLLwxquHVfzGHP
-#EXTINF:-1 tvg-id="wz_d330766c3a5d05b0e0" tvg-original="855" CUID="116" number="2" tvg-name="855" arc-timeshift="24" arc-time="24" catchup="shift" catchup-days="1" tvg-logo="https://icon.uspeh-bil.ru/icon/BOX%20Sportcast%20Live%205%20HD.png" group-title="Спорт",BOX SportCast Live 5 HD
+#EXTINF:-1 tvg-id="wz_20e56f56198bc8595c" tvg-original="855" CUID="116" number="2" tvg-name="855" arc-timeshift="24" arc-time="24" catchup="shift" catchup-days="1" tvg-logo="https://icon.uspeh-bil.ru/icon/BOX%20Sportcast%20Live%205%20HD.png" group-title="Спорт",BOX SportCast Live 5 HD
 https://live.uspeh.my/8460/video.m3u8?token=JNbLLwxquHVfzGHP
-#EXTINF:-1 tvg-id="wz_2009311643b6ff5a9a" tvg-original="856" CUID="116" number="2" tvg-name="856" arc-timeshift="24" arc-time="24" catchup="shift" catchup-days="1" tvg-logo="https://icon.uspeh-bil.ru/icon/BOX%20Sportcast%20Live%206%20HD.png" group-title="Спорт",BOX SportCast Live 6 HD
+#EXTINF:-1 tvg-id="wz_0ca5bc09e337230812" tvg-original="856" CUID="116" number="2" tvg-name="856" arc-timeshift="24" arc-time="24" catchup="shift" catchup-days="1" tvg-logo="https://icon.uspeh-bil.ru/icon/BOX%20Sportcast%20Live%206%20HD.png" group-title="Спорт",BOX SportCast Live 6 HD
 https://live.uspeh.my/8463/video.m3u8?token=JNbLLwxquHVfzGHP
 #EXTINF:-1 group-title="Спорт",CANAL MOTOR
 http://digicom.hls.iptvdc.com/canalmotor/index.m3u8
@@ -4972,7 +4972,7 @@ http://skai-live.siliconweb.com/media/cambria4/index.m3u8
 https://bild-und-ton.stream/sophiatv-it/smil:sophia-tv-it.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="SR" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/SR_Fernsehen_Logo_2023.svg/500px-SR_Fernsehen_Logo_2023.svg.png" tvg-id="SRFernsehen.de" tvg-chno="14" tvg-country="DE" group-title="Иностранные каналы",SR Ⓖ
 https://srfs.akamaized.net/hls/live/689649/srfsgeo/index.m3u8
-#EXTINF:-1 tvg-id="wz_f6b8a7431b653ab82d" tvg-original="StarChannel.gr" tvg-name="Star" tvg-logo="https://i.imgur.com/Hp0stVQ.png" tvg-chno="24" tvg-country="GR" group-title="Иностранные каналы",Star
+#EXTINF:-1 tvg-id="wz_a157784e9c2abe42bc" tvg-original="StarChannel.gr" tvg-name="Star" tvg-logo="https://i.imgur.com/Hp0stVQ.png" tvg-chno="24" tvg-country="GR" group-title="Иностранные каналы",Star
 https://livestar.siliconweb.com/starvod/star4/star4.m3u8
 #EXTINF:-1 tvg-name="Star Channel Finland" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/500px-Star_Channel_2020.svg.png" tvg-id="StarChannel.fi" tvg-chno="12" tvg-country="FI" group-title="Иностранные каналы",Star Channel Finland
 https://live-fi.tvkaista.net/star-channel/live.m3u8?src=freetv
