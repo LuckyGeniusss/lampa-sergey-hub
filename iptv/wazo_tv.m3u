@@ -60,7 +60,7 @@ https://ext.cdn.nashnet.tv/228.0.0.138/index.m3u8
 http://194.213.121.1:4321/udp/228.0.3.225:1234
 #EXTINF:-1 group-title="Украинские каналы",CTV HD
 http://194.213.121.1:4321/udp/228.0.3.239:1234
-#EXTINF:-1 tvg-id="wz_8362fe89e14005a070" tvg-original="Dacha.ua@SD" tvg-logo="https://i.imgur.com/xq6p9BZ.png" group-title="Украинские каналы",Dacha (1080p)
+#EXTINF:-1 tvg-id="wz_cdbfca1dbdd5b68b55" tvg-original="Dacha.ua@SD" tvg-logo="https://i.imgur.com/xq6p9BZ.png" group-title="Украинские каналы",Dacha (1080p)
 https://dash2.antik.sk/live/test_dacha_tv_atktv/playlist.m3u8
 #EXTINF:-1 tvg-id="DIM.ua@SD" tvg-logo="https://i.imgur.com/3cjaXIF.png" group-title="Украинские каналы",DIM
 https://dash2.antik.sk/live/telekanal_dim/playlist.m3u8
@@ -71,7 +71,7 @@ http://vcdn1.produck.company:1935/out/dtv/playlist.m3u8
 https://ext.cdn.nashnet.tv/228.0.1.60/index.m3u8
 #EXTINF:-1 tvg-id="wz_3cb60a7407609fe987" group-title="Украинские каналы",Espreso TV
 https://dash3.antik.sk/live/test_espresso/playlist.m3u8
-#EXTINF:-1 tvg-id="wz_b1dc2e0bc592bec8bd" tvg-original="EspresoTV.ua@SD" tvg-logo="https://i.imgur.com/xNatV8K.png" group-title="Украинские каналы",Espreso TV (1080p)
+#EXTINF:-1 tvg-id="wz_3cb60a7407609fe987" tvg-original="EspresoTV.ua@SD" tvg-logo="https://i.imgur.com/xNatV8K.png" group-title="Украинские каналы",Espreso TV (1080p)
 https://api-tv.ipnet.ua/api/v1/manifest/2118742594.m3u8
 #EXTINF:-1 tvg-id="wz_b630ec5f6399182d75" tvg-original="EWTNUkraine.ua@SD" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/c/c8/EWTN_Logo_and_Wordmark_%282016%29.svg/1920px-EWTN_Logo_and_Wordmark_%282016%29.svg.png" group-title="Украинские каналы",EWTN Ukraine (1080p)
 https://cdn3.wowza.com/1/WjduMm1tYnlwNXQx/M01NV3Uz/hls/live/playlist.m3u8
@@ -79,7 +79,7 @@ https://cdn3.wowza.com/1/WjduMm1tYnlwNXQx/M01NV3Uz/hls/live/playlist.m3u8
 https://dash2.antik.sk/live/test_film_drama_atktv/playlist.m3u8
 #EXTINF:-1 group-title="Украинские каналы",FREE ДОМ
 https://dash2.antik.sk/live/test_uatv/playlist.m3u8
-#EXTINF:-1 tvg-id="wz_549f68394f74edd171" tvg-original="FREEDOM.ua@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/FreeDOMUAlogo.svg/960px-FreeDOMUAlogo.svg.png" group-title="Украинские каналы",FREEDOM (1080p)
+#EXTINF:-1 tvg-id="wz_e37e6254dc440eab38" tvg-original="FREEDOM.ua@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/FreeDOMUAlogo.svg/960px-FreeDOMUAlogo.svg.png" group-title="Украинские каналы",FREEDOM (1080p)
 https://dash4.antik.sk/live/test_uatv/playlist.m3u8
 #EXTINF:-1 tvg-id="wz_549f68394f74edd171" group-title="Украинские каналы",FREEDOM UA HD
 http://portal.ott.pink/C3UK_UATVRU/index.m3u8?token=927E03BF1A83DF5DE6628CAF78BA2C13
@@ -104,7 +104,7 @@ https://cdn15.live-tv.cloud/ua_infinitas_tv/k2-abr/playlist.m3u8
 http://194.213.121.1:4321/udp/228.0.1.22:1234
 #EXTINF:-1 tvg-id="wz_b221201c70afc6ecf6" group-title="Украинские каналы",KINOWOOD* HD
 http://194.213.121.1:4321/udp/228.0.1.21:1234
-#EXTINF:-1 tvg-id="wz_8fffb6e63f8b2e835e" tvg-original="KusKus.ua@SD" tvg-logo="https://i.imgur.com/4a4qX0P.png" group-title="Украинские каналы",Kus-Kus
+#EXTINF:-1 tvg-id="wz_d7bf77266886eb61fe" tvg-original="KusKus.ua@SD" tvg-logo="https://i.imgur.com/4a4qX0P.png" group-title="Украинские каналы",Kus-Kus
 https://dash2.antik.sk/live/test_kuskus_tv_atktv/playlist.m3u8
 #EXTINF:-1 tvg-id="wz_1eaad6e2ce0764cd29" tvg-original="Kyiv.ua@SD" tvg-logo="https://i.imgur.com/TVuCY4N.png" group-title="Украинские каналы",Kyiv (1080p)
 https://api-tv.ipnet.ua/api/v1/manifest/1293296300.m3u8
@@ -658,7 +658,7 @@ https://stream8.cinerama.uz/1047/tracks-v1a1/mono.m3u8
 https://stream8.cinerama.uz/1052/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="RTBalkan.ru@SD" tvg-logo="https://pbs.twimg.com/media/FiHmjBrWIBsN41d.jpg" group-title="Русскоязычные каналы",RT Balkan (1080p)
 https://rt-srb.rttv.com/dvr/rtbalkan/playlist.m3u8
-#EXTINF:-1 tvg-id="wz_427bf18e1fa23cf2a6" tvg-original="RTDocumentary.ru@Russian" tvg-logo="https://i.imgur.com/aeu5zIC.png" group-title="Русскоязычные каналы",RT Documentary Russian (1080p)
+#EXTINF:-1 tvg-id="wz_c195e07de9b1c6d3f3" tvg-original="RTDocumentary.ru@Russian" tvg-logo="https://i.imgur.com/aeu5zIC.png" group-title="Русскоязычные каналы",RT Documentary Russian (1080p)
 https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8
 #EXTINF:-1 tvg-id="wz_d63a99307f4a614c98" tvg-original="RTenEspanol.ru" tvg-name="RT Español" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/500px-Russia-today-logo.svg.png" tvg-chno="5" group-title="Русскоязычные каналы",RT Español Ⓖ
 https://rt-esp.rttv.com/dvr/rtesp/playlist.m3u8
@@ -3496,7 +3496,7 @@ http://213.91.179.28:8000/play/a0ct
 http://88.212.15.50/live/test_ngc/playlist.m3u8
 #EXTINF:-1 tvg-id="NationalGeographic.mx@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Документальные",National Geographic (Mexico) (1080p)
 http://138.121.15.230:9002/NAT-GEO/index.m3u8
-#EXTINF:-1 tvg-id="wz_17f4cbab9b0ba2a5e7" tvg-original="National Geographic HD"  tvg-logo="https://icon.uspeh.my/icon/[magenta]%20National%20Geographic.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8176/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP" timeshift="7" group-title="Документальные",National Geographic HD
+#EXTINF:-1 tvg-id="wz_ce1113117f51a47124" tvg-original="National Geographic HD"  tvg-logo="https://icon.uspeh.my/icon/[magenta]%20National%20Geographic.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8176/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP" timeshift="7" group-title="Документальные",National Geographic HD
 https://live.uspeh.my/8176/video.m3u8?token=JNbLLwxquHVfzGHP
 #EXTINF:-1 tvg-id="wz_86743cbf84b603d023" tvg-original="NationalGeographicWild.bg@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Документальные",National Geographic Wild (Bulgaria)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
@@ -3606,13 +3606,13 @@ http://185.249.173.133:3333/play/a0b5/index.m3u8
 http://176.113.48.221:8986/59
 #EXTINF:-1 tvg-id="Wonder.uk@SD" tvg-logo="https://i.imgur.com/LquGNbh.png" group-title="Документальные",Wonder (1080p)
 https://lds-wonder-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="wz_03f8358e0fa72b7148" tvg-original="Авто Плюс"  tvg-logo="https://icon.uspeh.my/icon/%D0%90%D0%B2%D1%82%D0%BE%20%D0%9F%D0%BB%D1%8E%D1%81%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8095/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP" timeshift="7" group-title="Документальные",Авто Плюс
+#EXTINF:-1 tvg-id="wz_b54834fdf4f0a3e029" tvg-original="Авто Плюс"  tvg-logo="https://icon.uspeh.my/icon/%D0%90%D0%B2%D1%82%D0%BE%20%D0%9F%D0%BB%D1%8E%D1%81%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8095/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP" timeshift="7" group-title="Документальные",Авто Плюс
 https://live.uspeh.my/8095/video.m3u8?token=JNbLLwxquHVfzGHP
 #EXTINF:-1 tvg-id="wz_07b5d48ca2d5d9794b" tvg-original="БОБЁР"  tvg-logo="https://icon.uspeh.my/icon/%D0%91%D0%BE%D0%B1%D1%91%D1%80.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8172/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP" timeshift="14" group-title="Документальные",БОБЁР
 https://live.uspeh.my/8172/video.m3u8?token=JNbLLwxquHVfzGHP
-#EXTINF:-1 tvg-id="wz_9f0e52553210c8d704" tvg-original="Дикая охота HD"  tvg-logo="https://icon.uspeh.my/icon/%D0%94%D0%B8%D0%BA%D0%B0%D1%8F%20%D0%BE%D1%85%D0%BE%D1%82%D0%B0%20HD%20orig.png" catchup-days="0" group-title="Документальные",Дикая охота HD
+#EXTINF:-1 tvg-id="wz_34a5ec21a3d2ab7794" tvg-original="Дикая охота HD"  tvg-logo="https://icon.uspeh.my/icon/%D0%94%D0%B8%D0%BA%D0%B0%D1%8F%20%D0%BE%D1%85%D0%BE%D1%82%D0%B0%20HD%20orig.png" catchup-days="0" group-title="Документальные",Дикая охота HD
 https://live.uspeh.my/9206/video.m3u8?token=JNbLLwxquHVfzGHP
-#EXTINF:-1 tvg-id="wz_a46c79b7de909c8863" tvg-original="Дикий"  tvg-logo="https://icon.uspeh.my/icon/%D0%94%D0%B8%D0%BA%D0%B8%D0%B9%20orig.png" catchup-days="0" group-title="Документальные",Дикий
+#EXTINF:-1 tvg-id="wz_2fc1daedb2c8110e49" tvg-original="Дикий"  tvg-logo="https://icon.uspeh.my/icon/%D0%94%D0%B8%D0%BA%D0%B8%D0%B9%20orig.png" catchup-days="0" group-title="Документальные",Дикий
 https://live.uspeh.my/9205/video.m3u8?token=JNbLLwxquHVfzGHP
 #EXTINF:-1 tvg-id="wz_f9751a26b598abbc1d" tvg-original="Доктор"  tvg-logo="https://icon.uspeh.my/icon/%D0%94%D0%BE%D0%BA%D1%82%D0%BE%D1%80%20orig.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8214/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP" timeshift="14" group-title="Документальные",Доктор
 https://live.uspeh.my/8214/video.m3u8?token=JNbLLwxquHVfzGHP
@@ -4812,7 +4812,7 @@ https://5f22d76e220e1.streamlock.net/primafree/primafree/playlist.m3u8
 https://msh0203.stream.seeweb.it/live/flv:stream2.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="wz_aa270ad373f5928274" tvg-original="ProTV.ro" tvg-name="Pro TV" tvg-logo="https://i.imgur.com/aKAfKtW.png" tvg-chno="6" tvg-country="RO" group-title="Иностранные каналы",Pro TV
 https://cmero-ott-live.ssl.cdn.cra.cz/channels/cme-ro-voyo-news/playlist.m3u8?offsetSeconds=0&url=0
-#EXTINF:-1 tvg-id="wz_80e8f10ef24e5a0a71" tvg-original="QazaqstanInternational.kz" tvg-name="Qazaqstan" tvg-logo="" tvg-chno="2" tvg-country="KZ" group-title="Иностранные каналы",Qazaqstan
+#EXTINF:-1 tvg-id="wz_dd7e0d8f839e44e72f" tvg-original="QazaqstanInternational.kz" tvg-name="Qazaqstan" tvg-logo="" tvg-chno="2" tvg-country="KZ" group-title="Иностранные каналы",Qazaqstan
 https://qazaqstantv-stream.qazcdn.com/international/international/playlist.m3u8
 #EXTINF:-1 tvg-name="Quarto Canale Flegreo" tvg-logo="https://i.imgur.com/8RKY3Du.png" tvg-country="IT" group-title="Иностранные каналы",Quarto Canale Flegreo
 http://live.mariatvcdn.com/dialogos/171e41deedf405f10c7dd6311387fb43.sdp/playlist.m3u8
@@ -4972,7 +4972,7 @@ http://skai-live.siliconweb.com/media/cambria4/index.m3u8
 https://bild-und-ton.stream/sophiatv-it/smil:sophia-tv-it.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="SR" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/SR_Fernsehen_Logo_2023.svg/500px-SR_Fernsehen_Logo_2023.svg.png" tvg-id="SRFernsehen.de" tvg-chno="14" tvg-country="DE" group-title="Иностранные каналы",SR Ⓖ
 https://srfs.akamaized.net/hls/live/689649/srfsgeo/index.m3u8
-#EXTINF:-1 tvg-id="wz_a157784e9c2abe42bc" tvg-original="StarChannel.gr" tvg-name="Star" tvg-logo="https://i.imgur.com/Hp0stVQ.png" tvg-chno="24" tvg-country="GR" group-title="Иностранные каналы",Star
+#EXTINF:-1 tvg-id="wz_f6b8a7431b653ab82d" tvg-original="StarChannel.gr" tvg-name="Star" tvg-logo="https://i.imgur.com/Hp0stVQ.png" tvg-chno="24" tvg-country="GR" group-title="Иностранные каналы",Star
 https://livestar.siliconweb.com/starvod/star4/star4.m3u8
 #EXTINF:-1 tvg-name="Star Channel Finland" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/500px-Star_Channel_2020.svg.png" tvg-id="StarChannel.fi" tvg-chno="12" tvg-country="FI" group-title="Иностранные каналы",Star Channel Finland
 https://live-fi.tvkaista.net/star-channel/live.m3u8?src=freetv
@@ -6101,7 +6101,7 @@ https://qatartv.akamaized.net/hls/live/20000609/qtv1/master.m3u8
 https://qatartv.akamaized.net/hls/live/20000611/qtv2/master.m3u8
 #EXTINF:-1 tvg-name="Qatar Television The Holy Quran" tvg-logo="https://i.imgur.com/N5RB4sp.png" tvg-id="QatarTelevisionTheHolyQuran.qa" tvg-chno="3" tvg-country="QA" group-title="Другие",Qatar Television The Holy Quran
 https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master1080p.m3u8
-#EXTINF:-1 tvg-id="QazaqstanInternational.kz@SD" tvg-logo="https://cdn.qazaqstan.tv/qazaqstan.png?w=420&h=196&format=png&resize=aspectfill&g=centeralt=" group-title="Другие",Qazaqstan International (1080p)
+#EXTINF:-1 tvg-id="wz_f7b5d8a22f91cc8ce5" tvg-original="QazaqstanInternational.kz@SD" tvg-logo="https://cdn.qazaqstan.tv/qazaqstan.png?w=420&h=196&format=png&resize=aspectfill&g=centeralt=" group-title="Другие",Qazaqstan International (1080p)
 https://stream8.cinerama.uz/1431/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Другие",Qazaqstan KZ
 https://fs.uplink.kz/qazaqstan/mono.m3u8?token=onlinetv2
