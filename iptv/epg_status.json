@@ -61,13 +61,13 @@
       "mapped": 334
     }
   },
-  "programmes": 93078,
+  "programmes": 81437,
   "by_source": {
-    "lite": 23269,
+    "lite": 11806,
     "ua": 1557,
     "ie": 394,
     "uk": 6909,
-    "ru": 2347,
+    "ru": 2169,
     "world": 1966,
     "de": 677,
     "fr": 964,
@@ -84,5 +84,5 @@
     "sharept": 149,
     "bcu": 36615
   },
-  "epg_gzip_bytes": 10490600
+  "epg_gzip_bytes": 9771903
 }
