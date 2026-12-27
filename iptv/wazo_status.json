@@ -1,57 +1,57 @@
 {
-  "date_utc": "2026-12-26T11:41:22Z",
-  "checked": 8741,
-  "working": 3568,
+  "date_utc": "2026-12-27T06:31:36Z",
+  "checked": 8744,
+  "working": 3603,
   "groups": {
-    "Украинские каналы": 147,
-    "Русскоязычные каналы": 357,
-    "Детские": 121,
-    "Сериалы": 92,
-    "Музыка": 115,
-    "Развлечения": 47,
-    "Другие": 994,
-    "Новости": 89,
-    "Документальные": 101,
-    "Спорт": 113,
-    "Фильмы": 972,
+    "Украинские каналы": 141,
+    "Русскоязычные каналы": 382,
+    "Детские": 106,
+    "Сериалы": 86,
+    "Новости": 91,
+    "Музыка": 120,
+    "Другие": 973,
+    "Развлечения": 44,
+    "Спорт": 86,
+    "Документальные": 94,
+    "Фильмы": 1026,
     "Ирландские каналы": 2,
-    "Иностранные каналы": 418
+    "Иностранные каналы": 452
   },
   "ireland_verified": 2,
   "unified_playlist": "iptv/wazo_tv.m3u",
   "by_source": {
-    "UA IPTV-org": 79,
-    "Ukrainian-language IPTV-org": 4,
-    "RU-language IPTV-org": 260,
-    "IE IPTV-org": 47,
-    "UK IPTV-org": 127,
+    "UA IPTV-org": 82,
+    "Ukrainian-language IPTV-org": 5,
+    "RU-language IPTV-org": 277,
+    "IE IPTV-org": 46,
+    "UK IPTV-org": 125,
     "UA Free-TV": 19,
-    "RU Free-TV": 8,
-    "Provider": 421,
-    "Kino Plus": 27,
-    "UA IPTV-org-UA": 113,
-    "Kids": 20,
-    "PeersTV (moved)": 314,
-    "Free-TV worldwide": 903,
+    "RU Free-TV": 9,
+    "Provider": 494,
+    "Kino Plus": 14,
+    "UA IPTV-org-UA": 92,
+    "Kids": 5,
+    "PeersTV (moved)": 246,
+    "Free-TV worldwide": 951,
     "IE Oireachtas official": 1,
-    "IPTV-org world verified": 314,
-    "Verified candidate cache": 911
+    "IPTV-org world verified": 313,
+    "Verified candidate cache": 924
   },
   "sources": {
     "UA IPTV-org": {
       "fetched": true,
-      "extinf": 155,
-      "unique_added": 153
+      "extinf": 156,
+      "unique_added": 154
     },
     "Ukrainian-language IPTV-org": {
       "fetched": true,
-      "extinf": 138,
+      "extinf": 139,
       "unique_added": 8
     },
     "RU-language IPTV-org": {
       "fetched": true,
-      "extinf": 557,
-      "unique_added": 517
+      "extinf": 556,
+      "unique_added": 516
     },
     "IE IPTV-org": {
       "fetched": true,
@@ -60,8 +60,8 @@
     },
     "UK IPTV-org": {
       "fetched": true,
-      "extinf": 262,
-      "unique_added": 219
+      "extinf": 264,
+      "unique_added": 221
     },
     "UA Free-TV": {
       "fetched": true,
@@ -100,7 +100,7 @@
     },
     "Kherson webcam": {
       "fetched": false,
-      "error": "HTTP Error 401: Unauthorized"
+      "error": "<urlopen error [Errno 61] Connection refused>"
     },
     "Free-TV worldwide": {
       "fetched": true,
@@ -114,20 +114,20 @@
     },
     "Verified candidate cache": {
       "fetched": true,
-      "extinf": 6037,
-      "unique_added": 2713
+      "extinf": 6351,
+      "unique_added": 2714
     }
   },
-  "seconds": 2539,
-  "candidate_cache_size": 6351,
+  "seconds": 986,
+  "candidate_cache_size": 6453,
   "errors": [
     [
       "",
-      4717
+      5024
     ],
     [
-      "Command '['/usr/bin/ffmpeg', '-hide_banner', '-nostdin', '-loglevel', 'error', '-rw_timeout', '50000",
-      456
+      "Command '['/opt/homebrew/bin/ffmpeg', '-hide_banner', '-nostdin', '-loglevel', 'error', '-rw_timeout",
+      117
     ]
   ]
 }
