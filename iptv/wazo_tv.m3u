@@ -1010,7 +1010,7 @@ https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8
 https://live-gtrk.smotrim.ru/vgtrk/vladivostok/vostok24-hd/index.m3u8
 #EXTINF:-1 tvg-id="wz_c0e944bd0a4d7f2f2a" tvg-original="Yuvelirochka.ru@SD" tvg-logo="https://i.imgur.com/IcWtXCZ.png" group-title="Русскоязычные каналы",Yuvelirochka (576p)
 https://live-uvelirochka.cdnvideo.ru/uvelirochka/uvelirochka_720p3/playlist.m3u8
-#EXTINF:-1 tvg-id="ZaTV.ru@SD" tvg-logo="https://i.imgur.com/pVPTl8J.png" group-title="Русскоязычные каналы",Za! TV (576p)
+#EXTINF:-1 tvg-id="wz_6cb04dd66cf09b48b6" tvg-original="ZaTV.ru@SD" tvg-logo="https://i.imgur.com/pVPTl8J.png" group-title="Русскоязычные каналы",Za! TV (576p)
 https://streaming.televizor-24-tochka.ru/live/25.m3u8
 #EXTINF:-1 tvg-id="wz_2e4e1aeb78e119d16b" tvg-original="ZagorodnayaZhizn.ru@SD" tvg-logo="https://i.imgur.com/RoYd5pz.png" group-title="Русскоязычные каналы",Zagorodnaya Zhizn (1080p)
 https://stream8.cinerama.uz/1044/tracks-v1a1/mono.m3u8
@@ -3428,7 +3428,7 @@ https://jmp2.uk/plu-66bb3212fe11e5000883ea6b.m3u8
 http://edge02.cdn.omxx.net/live/ar/ae/osn/moonbug_kids/index.m3u8
 #EXTINF:-1 tvg-id="MoonbugKids.uk@SD" tvg-logo="https://i.imgur.com/vZHtxQb.png" group-title="Детские",Moonbug Kids (1080p)
 https://moonbug-rokuus.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="MrBeanAnimated.uk@English" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png" group-title="Детские",Mr Bean Animated (1080p)
+#EXTINF:-1 tvg-id="wz_9ff1db802fd0b8115c" tvg-original="MrBeanAnimated.uk@English" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png" group-title="Детские",Mr Bean Animated (1080p)
 https://amg00627-amg00627c23-samsung-au-4110.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="MrBeanLiveAction.uk@SD" tvg-logo="https://d2yv6y0n3qsl5c.cloudfront.net/MBEANP/MrBeanLiveAction-LG_LOGO_800x200.png" group-title="Детские",Mr Bean Live Action (1080p)
 https://amg00627-amg00627c39-samsung-gb-5569.playouts.now.amagi.tv/playlist.m3u8
@@ -4700,7 +4700,7 @@ https://cloudfront44.lexanetwork.com:1344/relay44_1/HDE046.sdp/playlist.m3u8
 https://tv.cdn.xsg.ge/gpb-1tv/index.m3u8
 #EXTINF:-1 tvg-name="Formula" tvg-logo="https://i.imgur.com/fsqBn8G.png" tvg-id="Formula.ge" tvg-chno="8" tvg-country="GE" group-title="Иностранные каналы",Formula
 https://c4635.cdn.xsg.ge/c4635/TVFormula/index.m3u8
-#EXTINF:-1 tvg-name="FOX Live Now" tvg-logo="https://graph.facebook.com/livenowfox/picture?width=200&height=200" tvg-id="FOXLiveNow.us" tvg-chno="5" tvg-country="US" group-title="Иностранные каналы",FOX Live Now
+#EXTINF:-1 tvg-id="wz_3309607cd513401b21" tvg-original="FOXLiveNow.us" tvg-name="FOX Live Now" tvg-logo="https://graph.facebook.com/livenowfox/picture?width=200&height=200" tvg-chno="5" tvg-country="US" group-title="Иностранные каналы",FOX Live Now
 https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="France 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/France_3_2018.svg/960px-France_3_2018.svg.png" tvg-id="France3.fr" tvg-chno="3" tvg-country="FR" group-title="Иностранные каналы",France 3
 http://89.187.185.76:8080/France3/index.m3u8
@@ -5642,7 +5642,7 @@ https://stream8.cinerama.uz/1444/tracks-v1a1/mono.m3u8
 http://s2.00x00.es/20960/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Bolt UA HD" group-title="Другие",Bolt UA HD
 http://s2.00x00.es/20961/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 group-title="Другие",BRAZZERS
+#EXTINF:-1 tvg-id="wz_5b76cac21a2973d3d5" group-title="Другие",BRAZZERS
 http://193.239.187.102/BRAZZERS/index.m3u8
 #EXTINF:-1 group-title="Другие",Brazzers TV
 http://185.23.80.23:8080/BrazzersTV/index.m3u8
