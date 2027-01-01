@@ -4126,7 +4126,7 @@ http://194.213.121.1:4321/udp/228.2.2.96:1234
 http://194.213.121.1:4321/udp/228.0.2.96:1234
 #EXTINF:-1 tvg-id="wz_926046f2aeaf3ed15e" group-title="Спорт",Футбол
 http://tv.ttk.mx:9065
-#EXTINF:-1 tvg-id="wz_29be7c9bd23b9f93e3" tvg-original="360TuneBox.nl@SD" tvg-logo="https://i.imgur.com/1Fyezng.png" group-title="Музыка",360TuneBox (1080p)
+#EXTINF:-1 tvg-id="wz_d78f084c4b7f1a1304" tvg-original="360TuneBox.nl@SD" tvg-logo="https://i.imgur.com/1Fyezng.png" group-title="Музыка",360TuneBox (1080p)
 https://dash3.antik.sk/live/test_360_tunebox_medium_atk/playlist.m3u8
 #EXTINF:-1 group-title="Музыка",70-80 TV [it]
 https://585b674743bbb.streamlock.net/9050/9050/playlist.m3u8
