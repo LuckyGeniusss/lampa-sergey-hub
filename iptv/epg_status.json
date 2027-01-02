@@ -1,9 +1,9 @@
 {
   "streams": 3603,
-  "assigned": 843,
-  "with_programme": 644,
+  "assigned": 844,
+  "with_programme": 645,
   "methods": {
-    "id": 205,
+    "id": 206,
     "ua_alias": 35,
     "exact": 53,
     "name": 495,
@@ -41,8 +41,8 @@
       "unmatched": 70
     },
     "Спорт": {
-      "unmatched": 60,
-      "mapped": 26
+      "unmatched": 57,
+      "mapped": 29
     },
     "Музыка": {
       "mapped": 22,
@@ -53,36 +53,36 @@
       "mapped": 19
     },
     "Иностранные каналы": {
-      "unmatched": 373,
-      "mapped": 79
+      "unmatched": 374,
+      "mapped": 78
     },
     "Другие": {
-      "unmatched": 638,
-      "mapped": 335
+      "unmatched": 639,
+      "mapped": 334
     }
   },
-  "programmes": 68181,
+  "programmes": 63878,
   "by_source": {
-    "lite": 26673,
-    "ua": 2863,
-    "ie": 409,
-    "uk": 7097,
-    "ru": 1890,
-    "world": 2245,
-    "de": 520,
-    "fr": 1051,
-    "pl": 2804,
-    "es": 522,
-    "it": 3475,
-    "nl": 2538,
-    "dearua": 464,
-    "dearru": 207,
-    "dearus": 8427,
-    "sharecz": 1483,
-    "sharetr": 399,
-    "sharero": 800,
-    "sharept": 139,
-    "bcu": 4175
+    "lite": 23121,
+    "ua": 2107,
+    "ie": 433,
+    "uk": 7145,
+    "ru": 1894,
+    "world": 2295,
+    "de": 559,
+    "fr": 1254,
+    "pl": 2778,
+    "es": 476,
+    "it": 3458,
+    "nl": 2720,
+    "dearua": 346,
+    "dearru": 208,
+    "dearus": 8136,
+    "sharecz": 1448,
+    "sharetr": 374,
+    "sharero": 845,
+    "sharept": 144,
+    "bcu": 4137
   },
-  "epg_gzip_bytes": 5282948
+  "epg_gzip_bytes": 5022977
 }
